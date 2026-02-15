@@ -110,7 +110,7 @@ const AboutPage = () => {
   ];
 
   return (
-    <div className="about-page">
+    <div className="about-page page-about">
       {/* Hero Section */}
       <div className="about-hero">
         <div className="about-hero-background">

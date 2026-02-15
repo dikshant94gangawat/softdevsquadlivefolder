@@ -343,7 +343,7 @@ const MobileAppDevelopment = () => {
   ];
 
   return (
-    <div className="mobile-app-page">
+    <div className="mobile-app-page page-mobile-app-development">
       {/* Hero Section */}
       <div className="mobile-hero">
         <div className="mobile-hero-background">

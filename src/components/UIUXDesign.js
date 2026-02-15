@@ -203,7 +203,7 @@ const UIUXDesign = () => {
   ];
 
   return (
-    <div className="uiux-page">
+    <div className="uiux-page page-uiux-design">
       {/* Hero Section */}
       <div className="uiux-hero">
         <div className="hero-background">

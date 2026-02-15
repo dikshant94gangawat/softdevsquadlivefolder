@@ -253,7 +253,7 @@ const EdTechPage = () => {
   ];
 
   return (
-    <div className="edtech-page">
+    <div className="edtech-page page-edtech">
       {/* Hero Section */}
       <div className="edtech-hero">
         <div className="hero-background">

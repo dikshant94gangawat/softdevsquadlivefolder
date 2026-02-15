@@ -95,7 +95,7 @@ const HelpCenterPage = () => {
   };
 
   return (
-    <div className="help-center-page">
+    <div className="help-center-page page-help-center">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

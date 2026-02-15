@@ -1,5 +1,5 @@
 /* Software Product Development Page Styles */
-.software-product-page {
+.page-software-product-development .software-product-page {
   min-height: 100vh;
   background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
   color: #ffffff;
@@ -7,7 +7,7 @@
 }
 
 /* Hero Section */
-.software-product-page .software-product-hero {
+.page-software-product-development .software-product-page .software-product-hero {
   position: relative;
   min-height: 100vh;
   display: flex;
@@ -17,7 +17,7 @@
   overflow: hidden;
 }
 
-.hero-background {
+.page-software-product-development .hero-background {
   position: absolute;
   top: 0;
   left: 0;
@@ -26,7 +26,7 @@
   z-index: 1;
 }
 
-.hero-pattern {
+.page-software-product-development .hero-pattern {
   position: absolute;
   top: 0;
   left: 0;
@@ -38,7 +38,7 @@
     radial-gradient(circle at 40% 40%, rgba(26, 188, 156, 0.05) 0%, transparent 50%);
 }
 
-.container {
+.page-software-product-development .container {
   max-width: 1366px;
   margin: 0 auto;
   padding: 0 20px;
@@ -46,7 +46,7 @@
   z-index: 2;
 }
 
-.software-product-page .software-product-hero-container {
+.page-software-product-development .software-product-page .software-product-hero-container {
   position: relative;
   z-index: 2;
   display: grid;
@@ -58,18 +58,18 @@
   padding: 0 20px;
 }
 
-.software-product-page .software-product-hero-content {
+.page-software-product-development .software-product-page .software-product-hero-content {
   text-align: left;
 }
 
-.software-product-page .software-product-hero-image {
+.page-software-product-development .software-product-page .software-product-hero-image {
   position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-.software-product-page .hero-badge {
+.page-software-product-development .software-product-page .hero-badge {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -84,11 +84,11 @@
   backdrop-filter: blur(10px);
 }
 
-.software-product-page .badge-icon {
+.page-software-product-development .software-product-page .badge-icon {
   font-size: 16px;
 }
 
-.software-product-page .software-product-hero-title {
+.page-software-product-development .software-product-page .software-product-hero-title {
   font-size: 3.5rem;
   font-weight: 800;
   line-height: 1.2;
@@ -99,14 +99,14 @@
   background-clip: text;
 }
 
-.software-product-page .highlight {
+.page-software-product-development .software-product-page .highlight {
   background: linear-gradient(135deg, #3498db 0%, #9b59b6 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
-.software-product-page .software-product-hero-subtitle {
+.page-software-product-development .software-product-page .software-product-hero-subtitle {
   font-size: 1.25rem;
   line-height: 1.6;
   color: #b0b0b0;
@@ -114,7 +114,7 @@
   max-width: 600px;
 }
 
-.software-product-page .hero-actions {
+.page-software-product-development .software-product-page .hero-actions {
   display: flex;
   gap: 20px;
   justify-content: center;
@@ -122,7 +122,7 @@
   flex-wrap: wrap;
 }
 
-.software-product-page .btn {
+.page-software-product-development .software-product-page .btn {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -136,34 +136,34 @@
   cursor: pointer;
 }
 
-.software-product-page .btn-primary {
+.page-software-product-development .software-product-page .btn-primary {
   background: linear-gradient(135deg, #ffd700, #ffed4e);
   color: #000;
   box-shadow: 0 10px 30px rgba(255, 215, 0, 0.3);
 }
 
-.software-product-page .btn-primary:hover {
+.page-software-product-development .software-product-page .btn-primary:hover {
   transform: translateY(-3px);
   box-shadow: 0 15px 40px rgba(255, 215, 0, 0.4);
 }
 
-.software-product-page .btn-outline {
+.page-software-product-development .software-product-page .btn-outline {
   background: transparent;
   color: #3498db;
   border: 2px solid #3498db;
   backdrop-filter: blur(10px);
 }
 
-.software-product-page .btn-outline:hover {
+.page-software-product-development .software-product-page .btn-outline:hover {
   background: rgba(52, 152, 219, 0.1);
   transform: translateY(-3px);
 }
 
-.software-product-page .btn-icon {
+.page-software-product-development .software-product-page .btn-icon {
   font-size: 16px;
 }
 
-.software-product-page .hero-stats {
+.page-software-product-development .software-product-page .hero-stats {
   display: flex;
   justify-content: center;
   gap: 60px;
@@ -171,7 +171,7 @@
   margin-top: 40px;
 }
 
-.software-product-page .stat-item {
+.page-software-product-development .software-product-page .stat-item {
   text-align: center;
   padding: 20px;
   background: rgba(255, 255, 255, 0.05);
@@ -181,13 +181,13 @@
   transition: all 0.3s ease;
 }
 
-.software-product-page .stat-item:hover {
+.page-software-product-development .software-product-page .stat-item:hover {
   transform: translateY(-5px);
   background: rgba(52, 152, 219, 0.1);
   border-color: rgba(52, 152, 219, 0.4);
 }
 
-.software-product-page .stat-number {
+.page-software-product-development .software-product-page .stat-number {
   font-size: 2.5rem;
   font-weight: 800;
   background: linear-gradient(135deg, #3498db 0%, #9b59b6 100%);
@@ -197,14 +197,14 @@
   margin-bottom: 8px;
 }
 
-.software-product-page .stat-label {
+.page-software-product-development .software-product-page .stat-label {
   font-size: 0.95rem;
   color: #b0b0b0;
   font-weight: 500;
 }
 
 /* Software Product Mockup Styling */
-.software-product-page .software-product-mockup-container {
+.page-software-product-development .software-product-page .software-product-mockup-container {
   position: relative;
   display: flex;
   gap: 1.5rem;
@@ -213,12 +213,12 @@
   flex-wrap: wrap;
 }
 
-.software-product-page .software-product-device {
+.page-software-product-development .software-product-page .software-product-device {
   position: relative;
   transition: all 0.3s ease;
 }
 
-.software-product-page .main-dashboard {
+.page-software-product-development .software-product-page .main-dashboard {
   width: 500px;
   height: 320px;
   background: linear-gradient(145deg, #2d2d3a, #1a1a24);
@@ -230,7 +230,7 @@
   z-index: 3;
 }
 
-.software-product-page .mobile-app {
+.page-software-product-development .software-product-page .mobile-app {
   width: 180px;
   height: 320px;
   background: linear-gradient(145deg, #2d2d3a, #1a1a24);
@@ -242,7 +242,7 @@
   z-index: 2;
 }
 
-.software-product-page .api-terminal {
+.page-software-product-development .software-product-page .api-terminal {
   width: 300px;
   height: 200px;
   background: linear-gradient(145deg, #2d2d3a, #1a1a24);
@@ -254,14 +254,14 @@
   z-index: 1;
 }
 
-.software-product-page .software-product-device:hover {
+.page-software-product-development .software-product-page .software-product-device:hover {
   transform: translateY(-5px) scale(1.02);
   box-shadow: 
     0 25px 80px rgba(52, 152, 219, 0.2),
     0 0 0 2px rgba(52, 152, 219, 0.3);
 }
 
-.software-product-page .dashboard-screen, .software-product-page .mobile-screen, .software-product-page .terminal-screen {
+.page-software-product-development .software-product-page .dashboard-screen, .page-software-product-development .software-product-page .mobile-screen, .page-software-product-development .software-product-page .terminal-screen {
   width: 100%;
   height: 100%;
   background: linear-gradient(135deg, #1a1a2e, #16213e);
@@ -270,16 +270,16 @@
   position: relative;
 }
 
-.software-product-page .mobile-screen {
+.page-software-product-development .software-product-page .mobile-screen {
   border-radius: 15px;
 }
 
-.software-product-page .terminal-screen {
+.page-software-product-development .software-product-page .terminal-screen {
   border-radius: 5px;
   background: #0d1117;
 }
 
-.software-product-page .software-product-interface, .software-product-page .mobile-software-product-interface {
+.page-software-product-development .software-product-page .software-product-interface, .page-software-product-development .software-product-page .mobile-software-product-interface {
   width: 100%;
   height: 100%;
   display: flex;
@@ -288,30 +288,30 @@
 }
 
 /* Dashboard Interface */
-.software-product-page .software-product-header {
+.page-software-product-development .software-product-page .software-product-header {
   padding: 10px 15px;
   background: rgba(255, 255, 255, 0.05);
   border-bottom: 1px solid rgba(52, 152, 219, 0.1);
 }
 
-.software-product-page .nav-bar {
+.page-software-product-development .software-product-page .nav-bar {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.software-product-page .logo {
+.page-software-product-development .software-product-page .logo {
   font-weight: bold;
   color: #3498db;
   font-size: 12px;
 }
 
-.software-product-page .nav-items {
+.page-software-product-development .software-product-page .nav-items {
   display: flex;
   gap: 12px;
 }
 
-.software-product-page .nav-item {
+.page-software-product-development .software-product-page .nav-item {
   color: #ffffff;
   font-size: 9px;
   padding: 3px 8px;
@@ -319,37 +319,37 @@
   background: rgba(52, 152, 219, 0.1);
 }
 
-.software-product-page .user-menu {
+.page-software-product-development .software-product-page .user-menu {
   display: flex;
   align-items: center;
 }
 
-.software-product-page .user-avatar {
+.page-software-product-development .software-product-page .user-avatar {
   width: 20px;
   height: 20px;
   background: linear-gradient(135deg, #3498db, #9b59b6);
   border-radius: 50%;
 }
 
-.software-product-page .software-product-content {
+.page-software-product-development .software-product-page .software-product-content {
   flex: 1;
   display: flex;
 }
 
-.software-product-page .dashboard-sidebar {
+.page-software-product-development .software-product-page .dashboard-sidebar {
   width: 120px;
   background: rgba(255, 255, 255, 0.03);
   border-right: 1px solid rgba(52, 152, 219, 0.1);
   padding: 10px;
 }
 
-.software-product-page .sidebar-menu {
+.page-software-product-development .software-product-page .sidebar-menu {
   display: flex;
   flex-direction: column;
   gap: 6px;
 }
 
-.software-product-page .menu-item {
+.page-software-product-development .software-product-page .menu-item {
   padding: 6px 8px;
   border-radius: 4px;
   font-size: 8px;
@@ -358,27 +358,27 @@
   transition: all 0.2s ease;
 }
 
-.software-product-page .menu-item.active {
+.page-software-product-development .software-product-page .menu-item.active {
   background: rgba(52, 152, 219, 0.2);
   color: #3498db;
 }
 
-.software-product-page .menu-item:hover {
+.page-software-product-development .software-product-page .menu-item:hover {
   background: rgba(255, 255, 255, 0.05);
 }
 
-.software-product-page .dashboard-main {
+.page-software-product-development .software-product-page .dashboard-main {
   flex: 1;
   padding: 15px;
 }
 
-.software-product-page .dashboard-stats {
+.page-software-product-development .software-product-page .dashboard-stats {
   display: flex;
   gap: 10px;
   margin-bottom: 15px;
 }
 
-.software-product-page .stat-card {
+.page-software-product-development .software-product-page .stat-card {
   flex: 1;
   background: rgba(52, 152, 219, 0.1);
   border-radius: 8px;
@@ -386,65 +386,65 @@
   border: 1px solid rgba(52, 152, 219, 0.2);
 }
 
-.software-product-page .stat-title {
+.page-software-product-development .software-product-page .stat-title {
   color: rgba(255, 255, 255, 0.7);
   font-size: 7px;
   margin-bottom: 4px;
   text-transform: uppercase;
 }
 
-.software-product-page .stat-value {
+.page-software-product-development .software-product-page .stat-value {
   color: #3498db;
   font-size: 11px;
   font-weight: bold;
   margin-bottom: 3px;
 }
 
-.software-product-page .stat-trend {
+.page-software-product-development .software-product-page .stat-trend {
   color: #4ade80;
   font-size: 7px;
 }
 
-.software-product-page .dashboard-chart {
+.page-software-product-development .software-product-page .dashboard-chart {
   background: rgba(255, 255, 255, 0.03);
   border-radius: 8px;
   padding: 10px;
   border: 1px solid rgba(52, 152, 219, 0.1);
 }
 
-.software-product-page .chart-header {
+.page-software-product-development .software-product-page .chart-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-bottom: 8px;
 }
 
-.software-product-page .chart-title {
+.page-software-product-development .software-product-page .chart-title {
   color: #ffffff;
   font-size: 9px;
   font-weight: bold;
 }
 
-.software-product-page .chart-period {
+.page-software-product-development .software-product-page .chart-period {
   color: rgba(255, 255, 255, 0.6);
   font-size: 7px;
 }
 
-.software-product-page .chart-area {
+.page-software-product-development .software-product-page .chart-area {
   height: 60px;
   display: flex;
   align-items: end;
   justify-content: center;
 }
 
-.software-product-page .chart-bars {
+.page-software-product-development .software-product-page .chart-bars {
   display: flex;
   gap: 3px;
   align-items: end;
   height: 100%;
 }
 
-.software-product-page .chart-bar {
+.page-software-product-development .software-product-page .chart-bar {
   width: 8px;
   background: linear-gradient(to top, #3498db, #9b59b6);
   border-radius: 2px 2px 0 0;
@@ -452,30 +452,30 @@
   transition: all 0.3s ease;
 }
 
-.software-product-page .chart-bar:hover {
+.page-software-product-development .software-product-page .chart-bar:hover {
   background: linear-gradient(to top, #2980b9, #8e44ad);
 }
 
 /* Mobile Interface */
-.software-product-page .mobile-header {
+.page-software-product-development .software-product-page .mobile-header {
   padding: 8px 12px;
   background: rgba(255, 255, 255, 0.05);
   border-bottom: 1px solid rgba(155, 89, 182, 0.1);
 }
 
-.software-product-page .mobile-nav {
+.page-software-product-development .software-product-page .mobile-nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.software-product-page .menu-icon, .software-product-page .notification-icon {
+.page-software-product-development .software-product-page .menu-icon, .page-software-product-development .software-product-page .notification-icon {
   color: #ffffff;
   font-size: 12px;
   position: relative;
 }
 
-.software-product-page .notification-badge {
+.page-software-product-development .software-product-page .notification-badge {
   position: absolute;
   top: -4px;
   right: -4px;
@@ -490,40 +490,40 @@
   color: #fff;
 }
 
-.software-product-page .mobile-logo {
+.page-software-product-development .software-product-page .mobile-logo {
   color: #9b59b6;
   font-weight: bold;
   font-size: 12px;
 }
 
-.software-product-page .mobile-content {
+.page-software-product-development .software-product-page .mobile-content {
   padding: 12px;
 }
 
-.software-product-page .mobile-welcome {
+.page-software-product-development .software-product-page .mobile-welcome {
   margin-bottom: 15px;
   text-align: center;
 }
 
-.software-product-page .welcome-text {
+.page-software-product-development .software-product-page .welcome-text {
   color: #ffffff;
   font-size: 11px;
   font-weight: bold;
   margin-bottom: 3px;
 }
 
-.software-product-page .welcome-subtitle {
+.page-software-product-development .software-product-page .welcome-subtitle {
   color: rgba(255, 255, 255, 0.7);
   font-size: 8px;
 }
 
-.software-product-page .mobile-metrics {
+.page-software-product-development .software-product-page .mobile-metrics {
   display: flex;
   gap: 10px;
   margin-bottom: 15px;
 }
 
-.software-product-page .mobile-metric {
+.page-software-product-development .software-product-page .mobile-metric {
   flex: 1;
   display: flex;
   align-items: center;
@@ -534,28 +534,28 @@
   border: 1px solid rgba(155, 89, 182, 0.2);
 }
 
-.software-product-page .metric-icon {
+.page-software-product-development .software-product-page .metric-icon {
   font-size: 12px;
 }
 
-.software-product-page .metric-value {
+.page-software-product-development .software-product-page .metric-value {
   color: #9b59b6;
   font-size: 9px;
   font-weight: bold;
 }
 
-.software-product-page .metric-label {
+.page-software-product-development .software-product-page .metric-label {
   color: rgba(255, 255, 255, 0.7);
   font-size: 7px;
 }
 
-.software-product-page .mobile-actions {
+.page-software-product-development .software-product-page .mobile-actions {
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
-.software-product-page .action-card {
+.page-software-product-development .software-product-page .action-card {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -566,22 +566,22 @@
   transition: all 0.2s ease;
 }
 
-.software-product-page .action-card:hover {
+.page-software-product-development .software-product-page .action-card:hover {
   background: rgba(155, 89, 182, 0.1);
 }
 
-.software-product-page .action-icon {
+.page-software-product-development .software-product-page .action-icon {
   font-size: 12px;
 }
 
-.software-product-page .action-title {
+.page-software-product-development .software-product-page .action-title {
   color: #ffffff;
   font-size: 8px;
   font-weight: bold;
 }
 
 /* Terminal Interface */
-.software-product-page .terminal-interface {
+.page-software-product-development .software-product-page .terminal-interface {
   width: 100%;
   height: 100%;
   display: flex;
@@ -591,7 +591,7 @@
   font-family: 'Courier New', monospace;
 }
 
-.software-product-page .terminal-header {
+.page-software-product-development .software-product-page .terminal-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -600,18 +600,18 @@
   border-bottom: 1px solid #30363d;
 }
 
-.software-product-page .terminal-title {
+.page-software-product-development .software-product-page .terminal-title {
   color: #f0f6fc;
   font-size: 8px;
   font-weight: bold;
 }
 
-.software-product-page .terminal-controls {
+.page-software-product-development .software-product-page .terminal-controls {
   display: flex;
   gap: 4px;
 }
 
-.software-product-page .control-btn {
+.page-software-product-development .software-product-page .control-btn {
   width: 8px;
   height: 8px;
   border-radius: 50%;
@@ -621,47 +621,47 @@
 .software-product-page .maximize { background: #4ade80; }
 .software-product-page .close { background: #ef4444; }
 
-.software-product-page .terminal-content {
+.page-software-product-development .software-product-page .terminal-content {
   flex: 1;
   padding: 10px;
   font-size: 8px;
   line-height: 1.4;
 }
 
-.software-product-page .terminal-line {
+.page-software-product-development .software-product-page .terminal-line {
   display: flex;
   gap: 5px;
   margin-bottom: 5px;
 }
 
-.software-product-page .terminal-prompt {
+.page-software-product-development .software-product-page .terminal-prompt {
   color: #4ade80;
   font-weight: bold;
 }
 
-.software-product-page .terminal-command {
+.page-software-product-development .software-product-page .terminal-command {
   color: #58a6ff;
 }
 
-.software-product-page .terminal-response {
+.page-software-product-development .software-product-page .terminal-response {
   margin: 8px 0;
   padding-left: 10px;
 }
 
-.software-product-page .json-response {
+.page-software-product-development .software-product-page .json-response {
   color: #c9d1d9;
   font-size: 7px;
 }
 
-.software-product-page .json-key {
+.page-software-product-development .software-product-page .json-key {
   color: #79c0ff;
 }
 
-.software-product-page .json-value {
+.page-software-product-development .software-product-page .json-value {
   color: #a5d6ff;
 }
 
-.terminal-cursor {
+.page-software-product-development .terminal-cursor {
   color: #4ade80;
   animation: blink 1s infinite;
 }
@@ -671,7 +671,7 @@
   51%, 100% { opacity: 0; }
 }
 
-.software-product-image-glow {
+.page-software-product-development .software-product-image-glow {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -690,13 +690,13 @@
 }
 
 /* Hero Stats and Actions Sections */
-.software-product-page .hero-stats-section {
+.page-software-product-development .software-product-page .hero-stats-section {
   padding: 4rem 0;
   background: linear-gradient(135deg, rgba(22, 33, 62, 0.95) 0%, rgba(15, 15, 35, 0.98) 100%);
   position: relative;
 }
 
-.software-product-page .hero-stats-section::before {
+.page-software-product-development .software-product-page .hero-stats-section::before {
   content: '';
   position: absolute;
   top: 0;
@@ -709,21 +709,21 @@
   pointer-events: none;
 }
 
-.software-product-page .hero-stats-section .hero-stats {
+.page-software-product-development .software-product-page .hero-stats-section .hero-stats {
   position: relative;
   z-index: 2;
   justify-content: center;
   margin: 0;
 }
 
-.software-product-page .hero-actions-section {
+.page-software-product-development .software-product-page .hero-actions-section {
   padding: 4rem 0;
   background: linear-gradient(135deg, rgba(15, 15, 35, 0.98) 0%, rgba(22, 33, 62, 0.95) 100%);
   text-align: center;
   position: relative;
 }
 
-.software-product-page .hero-actions-section::before {
+.page-software-product-development .software-product-page .hero-actions-section::before {
   content: '';
   position: absolute;
   top: 0;
@@ -736,7 +736,7 @@
   pointer-events: none;
 }
 
-.software-product-page .hero-actions-section .hero-actions {
+.page-software-product-development .software-product-page .hero-actions-section .hero-actions {
   position: relative;
   z-index: 2;
   justify-content: center;
@@ -744,17 +744,17 @@
 }
 
 /* Services Section */
-.software-product-page .software-product-services, .software-product-page .product-solutions {
+.page-software-product-development .software-product-page .software-product-services, .page-software-product-development .software-product-page .product-solutions {
   padding: 120px 0;
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
 }
 
-.software-product-page .section-header {
+.page-software-product-development .software-product-page .section-header {
   text-align: center;
   margin-bottom: 80px;
 }
 
-.software-product-page .section-title {
+.page-software-product-development .software-product-page .section-title {
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 20px;
@@ -764,20 +764,20 @@
   background-clip: text;
 }
 
-.software-product-page .section-subtitle {
+.page-software-product-development .software-product-page .section-subtitle {
   font-size: 1.1rem;
   color: rgba(255, 255, 255, 0.7);
   max-width: 600px;
   margin: 0 auto;
 }
 
-.software-product-page .services-grid {
+.page-software-product-development .software-product-page .services-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
   gap: 30px;
 }
 
-.software-product-page .service-card {
+.page-software-product-development .software-product-page .service-card {
   background: linear-gradient(135deg, #2a2a3e 0%, #1e1e2e 100%);
   padding: 40px 30px;
   border-radius: 20px;
@@ -788,7 +788,7 @@
   overflow: hidden;
 }
 
-.software-product-page .service-card::before {
+.page-software-product-development .software-product-page .service-card::before {
   content: '';
   position: absolute;
   top: 0;
@@ -800,17 +800,17 @@
   transition: opacity 0.3s ease;
 }
 
-.software-product-page .service-card:hover::before {
+.page-software-product-development .software-product-page .service-card:hover::before {
   opacity: 1;
 }
 
-.software-product-page .service-card:hover {
+.page-software-product-development .software-product-page .service-card:hover {
   transform: translateY(-10px);
   box-shadow: 0 20px 60px rgba(52, 152, 219, 0.3);
   border-color: rgba(52, 152, 219, 0.3);
 }
 
-.software-product-page .service-icon {
+.page-software-product-development .software-product-page .service-icon {
   width: 80px;
   height: 80px;
   border-radius: 50%;
@@ -824,7 +824,7 @@
   z-index: 2;
 }
 
-.software-product-page .solution-category {
+.page-software-product-development .software-product-page .solution-category {
   color: #3498db;
   font-size: 0.9rem;
   font-weight: 600;
@@ -833,7 +833,7 @@
   margin-bottom: 10px;
 }
 
-.software-product-page .service-title {
+.page-software-product-development .software-product-page .service-title {
   font-size: 1.5rem;
   font-weight: 600;
   margin-bottom: 15px;
@@ -842,7 +842,7 @@
   z-index: 2;
 }
 
-.software-product-page .service-description {
+.page-software-product-development .software-product-page .service-description {
   color: rgba(255, 255, 255, 0.8);
   line-height: 1.6;
   margin-bottom: 25px;
@@ -850,7 +850,7 @@
   z-index: 2;
 }
 
-.software-product-page .service-features {
+.page-software-product-development .software-product-page .service-features {
   list-style: none;
   padding: 0;
   margin: 0 0 25px 0;
@@ -858,7 +858,7 @@
   z-index: 2;
 }
 
-.software-product-page .service-feature {
+.page-software-product-development .software-product-page .service-feature {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -867,13 +867,13 @@
   font-size: 0.9rem;
 }
 
-.software-product-page .feature-icon {
+.page-software-product-development .software-product-page .feature-icon {
   color: #3498db;
   font-size: 0.8rem;
   flex-shrink: 0;
 }
 
-.software-product-page .service-cta {
+.page-software-product-development .software-product-page .service-cta {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -890,7 +890,7 @@
   overflow: hidden;
 }
 
-.software-product-page .service-cta::before {
+.page-software-product-development .software-product-page .service-cta::before {
   content: '';
   position: absolute;
   top: 0;
@@ -901,36 +901,36 @@
   transition: left 0.5s;
 }
 
-.software-product-page .service-cta:hover::before {
+.page-software-product-development .software-product-page .service-cta:hover::before {
   left: 100%;
 }
 
-.software-product-page .service-cta:hover {
+.page-software-product-development .software-product-page .service-cta:hover {
   transform: translateY(-2px);
   box-shadow: 0 10px 25px rgba(52, 152, 219, 0.3);
 }
 
-.software-product-page .cta-icon {
+.page-software-product-development .software-product-page .cta-icon {
   transition: transform 0.3s ease;
 }
 
-.software-product-page .service-cta:hover .cta-icon {
+.page-software-product-development .software-product-page .service-cta:hover .cta-icon {
   transform: translateX(3px);
 }
 
 /* Portfolio Section */
-.software-product-portfolio {
+.page-software-product-development .software-product-portfolio {
   padding: 100px 0;
   background: linear-gradient(135deg, #16213e 0%, #1a1a2e 100%);
 }
 
-.software-product-page .portfolio-grid {
+.page-software-product-development .software-product-page .portfolio-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
   gap: 40px;
 }
 
-.software-product-page .portfolio-card {
+.page-software-product-development .software-product-page .portfolio-card {
   background: linear-gradient(135deg, #2a2a3e 0%, #1e1e2e 100%);
   border-radius: 20px;
   overflow: hidden;
@@ -938,30 +938,30 @@
   border: 1px solid rgba(52, 152, 219, 0.1);
 }
 
-.software-product-page .portfolio-card:hover {
+.page-software-product-development .software-product-page .portfolio-card:hover {
   transform: translateY(-10px);
   box-shadow: 0 20px 60px rgba(52, 152, 219, 0.3);
   border-color: rgba(52, 152, 219, 0.3);
 }
 
-.software-product-page .portfolio-image {
+.page-software-product-development .software-product-page .portfolio-image {
   position: relative;
   height: 250px;
   overflow: hidden;
 }
 
-.software-product-page .portfolio-image img {
+.page-software-product-development .software-product-page .portfolio-image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform 0.3s ease;
 }
 
-.software-product-page .portfolio-card:hover .portfolio-image img {
+.page-software-product-development .software-product-page .portfolio-card:hover .portfolio-image img {
   transform: scale(1.05);
 }
 
-.software-product-page .portfolio-overlay {
+.page-software-product-development .software-product-page .portfolio-overlay {
   position: absolute;
   top: 0;
   left: 0;
@@ -975,28 +975,28 @@
   transition: opacity 0.3s ease;
 }
 
-.software-product-page .portfolio-card:hover .portfolio-overlay {
+.page-software-product-development .software-product-page .portfolio-card:hover .portfolio-overlay {
   opacity: 1;
 }
 
-.software-product-page .portfolio-stats {
+.page-software-product-development .software-product-page .portfolio-stats {
   display: flex;
   gap: 30px;
 }
 
-.software-product-page .portfolio-stat {
+.page-software-product-development .software-product-page .portfolio-stat {
   text-align: center;
   color: white;
 }
 
-.software-product-page .stat-value {
+.page-software-product-development .software-product-page .stat-value {
   display: block;
   font-size: 1.5rem;
   font-weight: 700;
   color: #ffffff;
 }
 
-.software-product-page .stat-key {
+.page-software-product-development .software-product-page .stat-key {
   display: block;
   font-size: 0.9rem;
   text-transform: capitalize;
@@ -1004,31 +1004,31 @@
   opacity: 0.9;
 }
 
-.software-product-page .portfolio-content {
+.page-software-product-development .software-product-page .portfolio-content {
   padding: 30px;
 }
 
-.software-product-page .portfolio-title {
+.page-software-product-development .software-product-page .portfolio-title {
   font-size: 1.4rem;
   font-weight: 600;
   margin-bottom: 15px;
   color: #ffffff;
 }
 
-.software-product-page .portfolio-description {
+.page-software-product-development .software-product-page .portfolio-description {
   color: rgba(255, 255, 255, 0.8);
   line-height: 1.6;
   margin-bottom: 20px;
 }
 
-.software-product-page .portfolio-technologies {
+.page-software-product-development .software-product-page .portfolio-technologies {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
   margin-bottom: 20px;
 }
 
-.software-product-page .tech-tag {
+.page-software-product-development .software-product-page .tech-tag {
   background: rgba(52, 152, 219, 0.1);
   color: #3498db;
   padding: 5px 12px;
@@ -1037,13 +1037,13 @@
   border: 1px solid rgba(52, 152, 219, 0.2);
 }
 
-.software-product-page .portfolio-features {
+.page-software-product-development .software-product-page .portfolio-features {
   display: flex;
   flex-wrap: wrap;
   gap: 15px;
 }
 
-.software-product-page .portfolio-feature {
+.page-software-product-development .software-product-page .portfolio-feature {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -1051,24 +1051,24 @@
   font-size: 0.9rem;
 }
 
-.software-product-page .feature-check {
+.page-software-product-development .software-product-page .feature-check {
   color: #4ade80;
   font-size: 0.8rem;
 }
 
 /* Technology Stack Section */
-.software-product-page .tech-stack {
+.page-software-product-development .software-product-page .tech-stack {
   padding: 100px 0;
   background: #1a1a2e;
 }
 
-.software-product-page .tech-categories {
+.page-software-product-development .software-product-page .tech-categories {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 50px;
 }
 
-.software-product-page .tech-category {
+.page-software-product-development .software-product-page .tech-category {
   background: linear-gradient(135deg, #2a2a3e 0%, #1e1e2e 100%);
   padding: 40px 30px;
   border-radius: 20px;
@@ -1076,13 +1076,13 @@
   transition: all 0.3s ease;
 }
 
-.software-product-page .tech-category:hover {
+.page-software-product-development .software-product-page .tech-category:hover {
   transform: translateY(-5px);
   box-shadow: 0 15px 40px rgba(52, 152, 219, 0.2);
   border-color: rgba(52, 152, 219, 0.3);
 }
 
-.software-product-page .category-title {
+.page-software-product-development .software-product-page .category-title {
   font-size: 1.3rem;
   font-weight: 600;
   margin-bottom: 25px;
@@ -1090,13 +1090,13 @@
   text-align: center;
 }
 
-.software-product-page .tech-items {
+.page-software-product-development .software-product-page .tech-items {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
   gap: 15px;
 }
 
-.software-product-page .tech-item {
+.page-software-product-development .software-product-page .tech-item {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1108,37 +1108,37 @@
   border: 1px solid rgba(52, 152, 219, 0.1);
 }
 
-.software-product-page .tech-item:hover {
+.page-software-product-development .software-product-page .tech-item:hover {
   background: rgba(52, 152, 219, 0.1);
   border-color: rgba(52, 152, 219, 0.3);
   transform: translateY(-2px);
 }
 
-.software-product-page .tech-icon {
+.page-software-product-development .software-product-page .tech-icon {
   font-size: 1.5rem;
   margin-bottom: 8px;
   color: #3498db;
 }
 
-.software-product-page .tech-name {
+.page-software-product-development .software-product-page .tech-name {
   font-size: 0.9rem;
   color: rgba(255, 255, 255, 0.8);
   font-weight: 500;
 }
 
 /* Process Section */
-.software-product-process {
+.page-software-product-development .software-product-process {
   padding: 100px 0;
   background: linear-gradient(135deg, #16213e 0%, #1a1a2e 100%);
 }
 
-.software-product-page .process-steps {
+.page-software-product-development .software-product-page .process-steps {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 40px;
 }
 
-.software-product-page .process-step {
+.page-software-product-development .software-product-page .process-step {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1151,13 +1151,13 @@
   position: relative;
 }
 
-.software-product-page .process-step:hover {
+.page-software-product-development .software-product-page .process-step:hover {
   background: rgba(52, 152, 219, 0.05);
   transform: translateY(-5px);
   border-color: rgba(52, 152, 219, 0.3);
 }
 
-.software-product-page .step-number {
+.page-software-product-development .software-product-page .step-number {
   width: 60px;
   height: 60px;
   border-radius: 50%;
@@ -1172,7 +1172,7 @@
   top: -10px;
 }
 
-.software-product-page .step-icon {
+.page-software-product-development .software-product-page .step-icon {
   font-size: 3rem;
   margin-bottom: 20px;
   padding: 20px;
@@ -1186,36 +1186,36 @@
   transition: all 0.3s ease;
 }
 
-.software-product-page .process-step:hover .step-icon {
+.page-software-product-development .software-product-page .process-step:hover .step-icon {
   transform: scale(1.1);
   background: rgba(52, 152, 219, 0.1);
 }
 
-.software-product-page .step-title {
+.page-software-product-development .software-product-page .step-title {
   font-size: 1.3rem;
   font-weight: 700;
   color: #ffffff;
   margin-bottom: 10px;
 }
 
-.software-product-page .step-description {
+.page-software-product-development .software-product-page .step-description {
   color: rgba(255, 255, 255, 0.8);
   line-height: 1.6;
 }
 
 /* Testimonials Section */
-.software-product-testimonials {
+.page-software-product-development .software-product-testimonials {
   padding: 100px 0;
   background: #1a1a2e;
 }
 
-.software-product-page .testimonials-grid {
+.page-software-product-development .software-product-page .testimonials-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
   gap: 30px;
 }
 
-.software-product-page .testimonial-card {
+.page-software-product-development .software-product-page .testimonial-card {
   background: linear-gradient(135deg, #2a2a3e 0%, #1e1e2e 100%);
   padding: 40px 30px;
   border-radius: 20px;
@@ -1223,40 +1223,40 @@
   transition: all 0.3s ease;
 }
 
-.software-product-page .testimonial-card:hover {
+.page-software-product-development .software-product-page .testimonial-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 15px 40px rgba(52, 152, 219, 0.2);
   border-color: rgba(52, 152, 219, 0.3);
 }
 
-.software-product-page .testimonial-content {
+.page-software-product-development .software-product-page .testimonial-content {
   margin-bottom: 30px;
 }
 
-.software-product-page .testimonial-stars {
+.page-software-product-development .software-product-page .testimonial-stars {
   display: flex;
   gap: 5px;
   margin-bottom: 20px;
 }
 
-.software-product-page .star {
+.page-software-product-development .software-product-page .star {
   color: #ffd700;
   font-size: 1.2rem;
 }
 
-.software-product-page .testimonial-text {
+.page-software-product-development .software-product-page .testimonial-text {
   color: rgba(255, 255, 255, 0.9);
   line-height: 1.6;
   font-style: italic;
 }
 
-.software-product-page .testimonial-author {
+.page-software-product-development .software-product-page .testimonial-author {
   display: flex;
   align-items: center;
   gap: 15px;
 }
 
-.software-product-page .author-avatar {
+.page-software-product-development .software-product-page .author-avatar {
   width: 60px;
   height: 60px;
   background: linear-gradient(135deg, #3498db 0%, #9b59b6 100%);
@@ -1268,20 +1268,20 @@
   flex-shrink: 0;
 }
 
-.author-info h4 {
+.page-software-product-development .author-info h4 {
   color: #ffffff;
   margin-bottom: 5px;
   font-weight: 600;
 }
 
-.author-info p {
+.page-software-product-development .author-info p {
   color: rgba(255, 255, 255, 0.7);
   font-size: 0.9rem;
   margin: 2px 0;
 }
 
 /* CTA Section */
-.software-product-cta {
+.page-software-product-development .software-product-cta {
   padding: 120px 0;
   background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
   text-align: center;
@@ -1289,7 +1289,7 @@
   overflow: hidden;
 }
 
-.software-product-page .software-product-cta::before {
+.page-software-product-development .software-product-page .software-product-cta::before {
   content: '';
   position: absolute;
   top: 0;
@@ -1302,7 +1302,7 @@
   z-index: 1;
 }
 
-.software-product-page .cta-content {
+.page-software-product-development .software-product-page .cta-content {
   max-width: 800px;
   margin: 0 auto;
   position: relative;
@@ -1310,7 +1310,7 @@
   display: block;
 }
 
-.software-product-page .cta-title {
+.page-software-product-development .software-product-page .cta-title {
   font-size: 3rem;
   font-weight: 800;
   margin-bottom: 24px;
@@ -1320,7 +1320,7 @@
   background-clip: text;
 }
 
-.software-product-page .cta-description {
+.page-software-product-development .software-product-page .cta-description {
   font-size: 1.2rem;
   color: #b0b0b0;
   line-height: 1.6;
@@ -1330,7 +1330,7 @@
   margin-right: auto;
 }
 
-.software-product-page .cta-buttons {
+.page-software-product-development .software-product-page .cta-buttons {
   display: flex;
   gap: 25px;
   justify-content: center;
@@ -1339,128 +1339,128 @@
 
 /* Responsive Design */
 @media (max-width: 768px) {
-  .software-product-page .software-product-hero-container {
+  .page-software-product-development .software-product-page .software-product-hero-container {
     grid-template-columns: 1fr;
     gap: 2rem;
     text-align: center;
   }
   
-  .software-product-page .software-product-hero-content {
+  .page-software-product-development .software-product-page .software-product-hero-content {
     text-align: center;
   }
   
-  .software-product-page .software-product-hero-title {
+  .page-software-product-development .software-product-page .software-product-hero-title {
     font-size: 2.5rem;
   }
   
-  .software-product-page .software-product-mockup-container {
+  .page-software-product-development .software-product-page .software-product-mockup-container {
     gap: 1rem;
     flex-direction: column;
     align-items: center;
   }
   
-  .software-product-page .main-dashboard {
+  .page-software-product-development .software-product-page .main-dashboard {
     width: 400px;
     height: 250px;
   }
   
-  .software-product-page .mobile-app {
+  .page-software-product-development .software-product-page .mobile-app {
     width: 160px;
     height: 280px;
   }
   
-  .software-product-page .api-terminal {
+  .page-software-product-development .software-product-page .api-terminal {
     width: 280px;
     height: 180px;
   }
   
-  .software-product-page .hero-actions {
+  .page-software-product-development .software-product-page .hero-actions {
     flex-direction: column;
     align-items: center;
   }
   
-  .software-product-page .hero-stats {
+  .page-software-product-development .software-product-page .hero-stats {
     gap: 20px;
   }
   
-  .software-product-page .stat-number {
+  .page-software-product-development .software-product-page .stat-number {
     font-size: 2rem;
   }
   
-  .software-product-page .services-grid {
+  .page-software-product-development .software-product-page .services-grid {
     grid-template-columns: 1fr;
   }
   
-  .software-product-page .portfolio-grid {
+  .page-software-product-development .software-product-page .portfolio-grid {
     grid-template-columns: 1fr;
   }
   
-  .software-product-page .tech-categories {
+  .page-software-product-development .software-product-page .tech-categories {
     grid-template-columns: 1fr;
   }
   
-  .software-product-page .process-steps {
+  .page-software-product-development .software-product-page .process-steps {
     grid-template-columns: 1fr;
   }
   
-  .software-product-page .testimonials-grid {
+  .page-software-product-development .software-product-page .testimonials-grid {
     grid-template-columns: 1fr;
   }
   
-  .software-product-page .portfolio-stats {
+  .page-software-product-development .software-product-page .portfolio-stats {
     gap: 15px;
   }
   
-  .software-product-page .cta-buttons {
+  .page-software-product-development .software-product-page .cta-buttons {
     flex-direction: column;
     align-items: center;
   }
 }
 
 @media (max-width: 480px) {
-  .software-product-page .hero-actions-section{
+  .page-software-product-development .software-product-page .hero-actions-section {
     padding: 1rem 0;
   }
-  .software-product-page .software-product-services, .software-product-page .product-solutions{
+  .page-software-product-development .software-product-page .software-product-services, .page-software-product-development .software-product-page .product-solutions {
     padding: 60px 0;
   }
-  .software-product-portfolio{
+  .page-software-product-development .software-product-portfolio {
     padding: 60px 0;
   }
-  .software-product-page .container {
+  .page-software-product-development .software-product-page .container {
     padding: 0 15px;
   }
   
-  .software-product-page .software-product-hero-title {
+  .page-software-product-development .software-product-page .software-product-hero-title {
     font-size: 2rem;
   }
   
-  .software-product-page .section-title {
+  .page-software-product-development .software-product-page .section-title {
     font-size: 2rem;
   }
   
-  .software-product-page .cta-title {
+  .page-software-product-development .software-product-page .cta-title {
     font-size: 2rem;
   }
   
   .software-product-page .service-card,
   .software-product-page .portfolio-card,
   .software-product-page .tech-category,
-  .software-product-page .testimonial-card {
+  .page-software-product-development .software-product-page .testimonial-card {
     padding: 30px 20px;
   }
   
-  .software-product-page .main-dashboard {
+  .page-software-product-development .software-product-page .main-dashboard {
     width: 320px;
     height: 200px;
   }
   
-  .software-product-page .mobile-app {
+  .page-software-product-development .software-product-page .mobile-app {
     width: 140px;
     height: 240px;
   }
   
-  .software-product-page .api-terminal {
+  .page-software-product-development .software-product-page .api-terminal {
     width: 240px;
     height: 150px;
   }

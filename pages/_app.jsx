@@ -12,7 +12,6 @@ import '../src/components/StartupsPage.css';
 import '../src/components/SoftwareProductDevelopment.css';
 import '../src/components/SignIn.css';
 import '../src/components/ServicesPage.css';
-import '../src/components/Services.css';
 import '../src/components/SaaSDevelopmentPage.css';
 import '../src/components/SMEsPage.css';
 import '../src/components/ReactNodePage.css';
@@ -32,8 +31,6 @@ import '../src/components/IntegrationServicesPage.css';
 import '../src/components/IndustriesPage.css';
 import '../src/components/ITRecruitmentPage.css';
 import '../src/components/ITConsultationPage.css';
-import '../src/components/Hero.css';
-import '../src/components/Hero-mobile.css';
 import '../src/components/HelpCenterPage.css';
 import '../src/components/HealthTechPage.css';
 import '../src/components/Header.css';
@@ -58,11 +55,9 @@ import '../src/components/BlogPage.css';
 import '../src/components/BlockChainDevelopment.css';
 import '../src/components/AgenciesPage.css';
 import '../src/components/AboutPage.css';
-import '../src/components/About.css';
 import '../src/components/APIReferencePage.css';
 import '../src/components/AIDevelopment.css';
 import '../src/components/ServicesPage.css';
-import '../src/components/Services.css';
 import { useRouter } from 'next/router';
 
 function MyApp({ Component, pageProps }) {

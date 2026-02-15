@@ -65,7 +65,7 @@ const OurStoryPage = () => {
   ];
 
   return (
-    <div className="our-story-page">
+    <div className="our-story-page page-our-story">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

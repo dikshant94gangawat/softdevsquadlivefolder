@@ -118,7 +118,7 @@ const TermsPage = () => {
   });
 
   return (
-    <div className="terms-page">
+    <div className="terms-page page-terms">
       {/* Hero Section */}
       <div className="terms-hero">
         <div className="terms-hero-background">

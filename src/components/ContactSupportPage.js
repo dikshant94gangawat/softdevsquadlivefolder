@@ -62,7 +62,7 @@ const ContactSupportPage = () => {
   ];
 
   return (
-    <div className="contact-support-page">
+    <div className="contact-support-page page-contact-support">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

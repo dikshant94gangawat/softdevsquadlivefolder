@@ -174,7 +174,7 @@ const ECommercePage = () => {
   ];
 
   return (
-    <div className="ecommerce-page">
+    <div className="ecommerce-page page-ecommerce">
       {/* Hero Section */}
       <div className="ecommerce-hero">
         <div className="hero-background">

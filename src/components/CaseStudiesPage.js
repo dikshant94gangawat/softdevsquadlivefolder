@@ -101,7 +101,7 @@ const CaseStudiesPage = () => {
   ];
 
   return (
-    <div className="case-studies-page">
+    <div className="case-studies-page page-case-studies">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

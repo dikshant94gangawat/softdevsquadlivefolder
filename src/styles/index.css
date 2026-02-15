@@ -111,6 +111,7 @@ p {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: var(--spacing-sm);
   padding: var(--spacing-md) var(--spacing-xl);
   border: none;
   border-radius: var(--radius-lg);

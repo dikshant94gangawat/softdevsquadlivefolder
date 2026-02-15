@@ -1,11 +1,11 @@
-.it-consultation-page {
+.page-it-consultation .it-consultation-page {
   min-height: 100vh;
   background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
   color: #ffffff;
   overflow-x: hidden;
 }
 
-.it-consultation-page .page-hero {
+.page-it-consultation .it-consultation-page .page-hero {
   position: relative;
   min-height: 80vh;
   display: flex;
@@ -15,7 +15,7 @@
   overflow: hidden;
 }
 
-.it-consultation-page .hero-background {
+.page-it-consultation .it-consultation-page .hero-background {
   position: absolute;
   top: 0;
   left: 0;
@@ -24,7 +24,7 @@
   z-index: 1;
 }
 
-.it-consultation-page .hero-pattern {
+.page-it-consultation .it-consultation-page .hero-pattern {
   position: absolute;
   top: 0;
   left: 0;
@@ -35,7 +35,7 @@
     radial-gradient(circle at 80% 20%, rgba(255, 111, 0, 0.1) 0%, transparent 50%);
 }
 
-.it-consultation-page .hero-container {
+.page-it-consultation .it-consultation-page .hero-container {
   position: relative;
   z-index: 2;
   max-width: 1200px;
@@ -44,7 +44,7 @@
   text-align: center;
 }
 
-.it-consultation-page .hero-badge {
+.page-it-consultation .it-consultation-page .hero-badge {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -59,11 +59,11 @@
   backdrop-filter: blur(10px);
 }
 
-.it-consultation-page .badge-icon {
+.page-it-consultation .it-consultation-page .badge-icon {
   font-size: 16px;
 }
 
-.it-consultation-page .hero-title {
+.page-it-consultation .it-consultation-page .hero-title {
   font-size: 3.5rem;
   font-weight: 800;
   line-height: 1.2;
@@ -74,14 +74,14 @@
   background-clip: text;
 }
 
-.it-consultation-page .highlight {
+.page-it-consultation .it-consultation-page .highlight {
   background: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
-.it-consultation-page .hero-subtitle {
+.page-it-consultation .it-consultation-page .hero-subtitle {
   font-size: 1.25rem;
   line-height: 1.6;
   color: #b0b0b0;
@@ -91,14 +91,14 @@
   margin-right: auto;
 }
 
-.it-consultation-page .hero-actions {
+.page-it-consultation .it-consultation-page .hero-actions {
   display: flex;
   gap: 20px;
   justify-content: center;
   flex-wrap: wrap;
 }
 
-.it-consultation-page .btn {
+.page-it-consultation .it-consultation-page .btn {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -111,40 +111,40 @@
   border: 2px solid transparent;
 }
 
-.it-consultation-page .btn-primary {
+.page-it-consultation .it-consultation-page .btn-primary {
   background: linear-gradient(135deg, #8b5cf6, #3b82f6);
   color: #fff;
   box-shadow: 0 8px 32px rgba(139, 92, 246, 0.3);
 }
 
-.it-consultation-page .btn-primary:hover {
+.page-it-consultation .it-consultation-page .btn-primary:hover {
   transform: translateY(-3px);
   box-shadow: 0 12px 40px rgba(139, 92, 246, 0.5);
 }
 
-.it-consultation-page .btn-outline {
+.page-it-consultation .it-consultation-page .btn-outline {
   background: transparent;
   color: #8b5cf6;
   border: 2px solid #8b5cf6;
   backdrop-filter: blur(10px);
 }
 
-.it-consultation-page .btn-outline:hover {
+.page-it-consultation .it-consultation-page .btn-outline:hover {
   background: rgba(139, 92, 246, 0.1);
   transform: translateY(-3px);
   box-shadow: 0 8px 32px rgba(139, 92, 246, 0.3);
 }
 
-.it-consultation-page .btn-icon {
+.page-it-consultation .it-consultation-page .btn-icon {
   font-size: 18px;
 }
 
-.it-consultation-page .hero-stats-section {
+.page-it-consultation .it-consultation-page .hero-stats-section {
   padding: 60px 0;
   background: linear-gradient(135deg, rgba(22, 33, 62, 0.95) 0%, rgba(15, 15, 35, 0.98) 100%);
 }
 
-.it-consultation-page .hero-stats {
+.page-it-consultation .it-consultation-page .hero-stats {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 30px;
@@ -152,7 +152,7 @@
   margin: 0 auto;
 }
 
-.it-consultation-page .stat-item {
+.page-it-consultation .it-consultation-page .stat-item {
   text-align: center;
   padding: 20px;
   background: rgba(255, 255, 255, 0.05);
@@ -162,13 +162,13 @@
   transition: all 0.3s ease;
 }
 
-.it-consultation-page .stat-item:hover {
+.page-it-consultation .it-consultation-page .stat-item:hover {
   transform: translateY(-5px);
   border-color: rgba(139, 92, 246, 0.5);
   box-shadow: 0 10px 30px rgba(139, 92, 246, 0.2);
 }
 
-.it-consultation-page .stat-number {
+.page-it-consultation .it-consultation-page .stat-number {
   display: block;
   font-size: 2.5rem;
   font-weight: 800;
@@ -176,23 +176,23 @@
   margin-bottom: 8px;
 }
 
-.it-consultation-page .stat-label {
+.page-it-consultation .it-consultation-page .stat-label {
   font-size: 14px;
   color: #b0b0b0;
   font-weight: 500;
 }
 
-.it-consultation-page .services-section {
+.page-it-consultation .it-consultation-page .services-section {
   padding: 100px 0;
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0a0a0a 100%);
 }
 
-.it-consultation-page .section-header {
+.page-it-consultation .it-consultation-page .section-header {
   text-align: center;
   margin-bottom: 80px;
 }
 
-.it-consultation-page .section-title {
+.page-it-consultation .it-consultation-page .section-title {
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 20px;
@@ -202,7 +202,7 @@
   background-clip: text;
 }
 
-.it-consultation-page .section-subtitle {
+.page-it-consultation .it-consultation-page .section-subtitle {
   font-size: 1.1rem;
   color: #b0b0b0;
   max-width: 600px;
@@ -210,13 +210,13 @@
   line-height: 1.6;
 }
 
-.it-consultation-page .services-grid {
+.page-it-consultation .it-consultation-page .services-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
   gap: 30px;
 }
 
-.it-consultation-page .service-card {
+.page-it-consultation .it-consultation-page .service-card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(139, 92, 246, 0.2);
   border-radius: 20px;
@@ -225,37 +225,37 @@
   backdrop-filter: blur(10px);
 }
 
-.it-consultation-page .service-card:hover {
+.page-it-consultation .it-consultation-page .service-card:hover {
   transform: translateY(-10px);
   border-color: rgba(139, 92, 246, 0.5);
   box-shadow: 0 20px 40px rgba(139, 92, 246, 0.2);
 }
 
-.it-consultation-page .service-icon {
+.page-it-consultation .it-consultation-page .service-icon {
   font-size: 2.5rem;
   margin-bottom: 20px;
 }
 
-.it-consultation-page .service-title {
+.page-it-consultation .it-consultation-page .service-title {
   font-size: 1.4rem;
   font-weight: 700;
   margin-bottom: 15px;
   color: #8b5cf6;
 }
 
-.it-consultation-page .service-description {
+.page-it-consultation .it-consultation-page .service-description {
   color: #b0b0b0;
   line-height: 1.6;
   margin-bottom: 20px;
 }
 
-.it-consultation-page .service-features {
+.page-it-consultation .it-consultation-page .service-features {
   list-style: none;
   padding: 0;
   margin-bottom: 25px;
 }
 
-.it-consultation-page .service-feature {
+.page-it-consultation .it-consultation-page .service-feature {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -264,13 +264,13 @@
   font-size: 14px;
 }
 
-.it-consultation-page .feature-icon {
+.page-it-consultation .it-consultation-page .feature-icon {
   color: #8b5cf6;
   font-size: 12px;
   flex-shrink: 0;
 }
 
-.it-consultation-page .service-cta {
+.page-it-consultation .it-consultation-page .service-cta {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -281,33 +281,33 @@
   transition: all 0.3s ease;
 }
 
-.it-consultation-page .service-cta:hover {
+.page-it-consultation .it-consultation-page .service-cta:hover {
   color: #3b82f6;
   transform: translateX(5px);
 }
 
-.it-consultation-page .cta-icon {
+.page-it-consultation .it-consultation-page .cta-icon {
   font-size: 12px;
   transition: transform 0.3s ease;
 }
 
-.it-consultation-page .service-cta:hover .cta-icon {
+.page-it-consultation .it-consultation-page .service-cta:hover .cta-icon {
   transform: translateX(3px);
 }
 
-.it-consultation-page .cta-section {
+.page-it-consultation .it-consultation-page .cta-section {
   padding: 100px 0;
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0a0a0a 100%);
   text-align: center;
 }
 
-.it-consultation-page .cta-content {
+.page-it-consultation .it-consultation-page .cta-content {
   max-width: 800px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
-.it-consultation-page .cta-title {
+.page-it-consultation .it-consultation-page .cta-title {
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 20px;
@@ -317,99 +317,99 @@
   background-clip: text;
 }
 
-.it-consultation-page .cta-subtitle {
+.page-it-consultation .it-consultation-page .cta-subtitle {
   font-size: 1.1rem;
   color: #b0b0b0;
   line-height: 1.6;
   margin-bottom: 40px;
 }
 
-.it-consultation-page .cta-actions {
+.page-it-consultation .it-consultation-page .cta-actions {
   display: flex;
   gap: 20px;
   justify-content: center;
   flex-wrap: wrap;
 }
 
-.it-consultation-page .container {
+.page-it-consultation .it-consultation-page .container {
   max-width: 1366px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
 @media (max-width: 768px) {
-  .it-consultation-page .hero-title {
+  .page-it-consultation .it-consultation-page .hero-title {
     font-size: 2.5rem;
   }
   
-  .it-consultation-page .hero-subtitle {
+  .page-it-consultation .it-consultation-page .hero-subtitle {
     font-size: 1.1rem;
   }
   
-  .it-consultation-page .hero-actions {
+  .page-it-consultation .it-consultation-page .hero-actions {
     flex-direction: column;
     align-items: center;
   }
   
-  .it-consultation-page .btn {
+  .page-it-consultation .it-consultation-page .btn {
     width: 100%;
     max-width: 300px;
     justify-content: center;
   }
   
-  .it-consultation-page .hero-stats {
+  .page-it-consultation .it-consultation-page .hero-stats {
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
   }
   
-  .it-consultation-page .section-title {
+  .page-it-consultation .it-consultation-page .section-title {
     font-size: 2rem;
   }
   
-  .it-consultation-page .services-grid {
+  .page-it-consultation .it-consultation-page .services-grid {
     grid-template-columns: 1fr;
   }
   
-  .it-consultation-page .cta-actions {
+  .page-it-consultation .it-consultation-page .cta-actions {
     flex-direction: column;
     align-items: center;
   }
   
-  .it-consultation-page .cta-title {
+  .page-it-consultation .it-consultation-page .cta-title {
     font-size: 2rem;
   }
 }
 
 @media (max-width: 480px) {
-  .it-consultation-page .page-hero {
+  .page-it-consultation .it-consultation-page .page-hero {
     padding: 100px 0 60px;
   }
   
-  .it-consultation-page .hero-title {
+  .page-it-consultation .it-consultation-page .hero-title {
     font-size: 2rem;
   }
   
-  .it-consultation-page .hero-stats {
+  .page-it-consultation .it-consultation-page .hero-stats {
     grid-template-columns: 1fr;
   }
   
-  .it-consultation-page .stat-number {
+  .page-it-consultation .it-consultation-page .stat-number {
     font-size: 2rem;
   }
   
-  .it-consultation-page .section-title {
+  .page-it-consultation .it-consultation-page .section-title {
     font-size: 1.8rem;
   }
   
-  .it-consultation-page .service-card {
+  .page-it-consultation .it-consultation-page .service-card {
     padding: 20px;
   }
 }
 
-.it-consultation-page .cta-section .cta-content {
+.page-it-consultation .it-consultation-page .cta-section .cta-content {
     display: block;
 }
 
-.it-consultation-page .cta-section .cta-content .cta-actions {
+.page-it-consultation .it-consultation-page .cta-section .cta-content .cta-actions {
     flex-direction: row;
 }

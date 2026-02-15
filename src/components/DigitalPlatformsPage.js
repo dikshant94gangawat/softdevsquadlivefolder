@@ -252,7 +252,7 @@ const DigitalPlatformsPage = () => {
   ];
 
   return (
-    <div className="digital-platforms-page">
+    <div className="digital-platforms-page page-digital-platforms">
       {/* Hero Section */}
       <div className="digital-platforms-hero">
         <div className="hero-background">

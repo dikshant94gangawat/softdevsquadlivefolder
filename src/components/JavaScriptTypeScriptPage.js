@@ -54,7 +54,7 @@ const JavaScriptTypeScriptPage = () => {
   ];
 
   return (
-    <div className="js-ts-page">
+    <div className="js-ts-page page-javascript-typescript">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

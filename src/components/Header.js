@@ -36,8 +36,8 @@ const Header = () => {
   };
 
   return (
-    <header className={mapClasses(styles, `header ${isScrolled ? 'header-scrolled' : ''}`)}>
-      <div className={mapClasses(styles, 'container')}>
+    <header className={mapClasses(styles, `header page-header ${isScrolled ? 'header-scrolled' : ''}`)}>
+      <div className={mapClasses(styles, 'container') + ' container'}>
         <div className={mapClasses(styles, 'header-content')}>
           {/* Logo */}
           <Link href="/" legacyBehavior>
@@ -48,7 +48,7 @@ const Header = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className={mapClasses(styles, 'nav-desktop')}>
+          <nav className={mapClasses(styles, 'nav-desktop') + ' nav-desktop'}>
             <ul className={mapClasses(styles, 'nav-list')}>
                           <li className={mapClasses(styles, 'nav-item')}>
               <Link href="/" legacyBehavior>
@@ -157,13 +157,13 @@ const Header = () => {
           </nav>
 
           {/* Action Buttons */}
-          <div className={mapClasses(styles, 'header-actions')}>
+          <div className={mapClasses(styles, 'header-actions') + ' header-actions'}>
             <Link href="/demo" legacyBehavior><a className={mapClasses(styles, 'btn btn-primary btn-sm')}>Book Demo</a></Link>
           </div>
 
           {/* Mobile Menu Button */}
           <button 
-            className={mapClasses(styles, 'menu-toggle')}
+            className={mapClasses(styles, 'menu-toggle') + ' menu-toggle'}
             onClick={toggleMenu}
             aria-label="Toggle menu"
           >
@@ -172,7 +172,7 @@ const Header = () => {
         </div>
 
         {/* Mobile Navigation */}
-        <nav className={mapClasses(styles, `nav-mobile ${isMenuOpen ? 'nav-mobile-open' : ''}`)}>
+        <nav className={mapClasses(styles, `nav-mobile ${isMenuOpen ? 'nav-mobile-open' : ''}`) + ` nav-mobile${isMenuOpen ? ' nav-mobile-open' : ''}`}>
           <ul className={mapClasses(styles, 'nav-mobile-list')}>
             <li>
               <Link href="/" legacyBehavior><a className={mapClasses(styles, 'nav-mobile-link')} onClick={closeMenu}>🏠 Home</a></Link>

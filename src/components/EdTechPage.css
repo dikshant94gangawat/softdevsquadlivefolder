@@ -1,5 +1,5 @@
 /* EdTech Page Styles - Inherits from HealthTech base styles */
-.edtech-page {
+.page-edtech .edtech-page {
   min-height: 100vh;
   background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
   color: #ffffff;
@@ -7,7 +7,7 @@
 }
 
 /* Hero Section */
-.edtech-hero {
+.page-edtech .edtech-hero {
   position: relative;
   min-height: 100vh;
   display: flex;
@@ -17,7 +17,7 @@
   overflow: hidden;
 }
 
-.hero-background {
+.page-edtech .hero-background {
   position: absolute;
   top: 0;
   left: 0;
@@ -26,7 +26,7 @@
   z-index: 1;
 }
 
-.hero-pattern {
+.page-edtech .hero-pattern {
   position: absolute;
   top: 0;
   left: 0;
@@ -38,7 +38,7 @@
     radial-gradient(circle at 40% 40%, rgba(255, 215, 0, 0.05) 0%, transparent 50%);
 }
 
-.edtech-hero-container {
+.page-edtech .edtech-hero-container {
   position: relative;
   z-index: 2;
   display: grid;
@@ -50,18 +50,18 @@
   padding: 0 20px;
 }
 
-.edtech-hero-content {
+.page-edtech .edtech-hero-content {
   text-align: left;
 }
 
-.edtech-hero-image {
+.page-edtech .edtech-hero-image {
   position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-.hero-badge {
+.page-edtech .hero-badge {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -76,11 +76,11 @@
   backdrop-filter: blur(10px);
 }
 
-.badge-icon {
+.page-edtech .badge-icon {
   font-size: 16px;
 }
 
-.edtech-hero-title {
+.page-edtech .edtech-hero-title {
   font-size: 3.5rem;
   font-weight: 800;
   line-height: 1.2;
@@ -91,14 +91,14 @@
   background-clip: text;
 }
 
-.highlight {
+.page-edtech .highlight {
   background: linear-gradient(135deg, #00ffff 0%, #8a2be2 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
-.edtech-hero-subtitle {
+.page-edtech .edtech-hero-subtitle {
   font-size: 1.25rem;
   line-height: 1.6;
   color: #b0b0b0;
@@ -106,7 +106,7 @@
   max-width: 600px;
 }
 
-.hero-actions {
+.page-edtech .hero-actions {
   display: flex;
   gap: 20px;
   justify-content: center;
@@ -114,7 +114,7 @@
   flex-wrap: wrap;
 }
 
-.btn {
+.page-edtech .btn {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -129,35 +129,35 @@
   overflow: hidden;
 }
 
-.btn-primary {
+.page-edtech .btn-primary {
   background: linear-gradient(135deg, #ffd700, #ffed4e);
   color: #000;
   box-shadow: 0 8px 32px rgba(255, 215, 0, 0.3);
 }
 
-.btn-primary:hover {
+.page-edtech .btn-primary:hover {
   transform: translateY(-3px);
   box-shadow: 0 12px 40px rgba(255, 215, 0, 0.5);
 }
 
-.btn-outline {
+.page-edtech .btn-outline {
   background: transparent;
   color: #00ffff;
   border: 2px solid #00ffff;
   backdrop-filter: blur(10px);
 }
 
-.btn-outline:hover {
+.page-edtech .btn-outline:hover {
   background: rgba(0, 255, 255, 0.1);
   transform: translateY(-3px);
   box-shadow: 0 8px 32px rgba(0, 255, 255, 0.3);
 }
 
-.btn-icon {
+.page-edtech .btn-icon {
   font-size: 18px;
 }
 
-.hero-stats {
+.page-edtech .hero-stats {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 30px;
@@ -166,14 +166,14 @@
 }
 
 /* EdTech Laptop Visualization */
-.edtech-visual-container {
+.page-edtech .edtech-visual-container {
   position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-.edtech-laptop {
+.page-edtech .edtech-laptop {
   width: 400px;
   height: 250px;
   background: linear-gradient(145deg, #2d2d3a, #1a1a24);
@@ -187,7 +187,7 @@
   transition: all 0.3s ease;
 }
 
-.edtech-laptop:hover {
+.page-edtech .edtech-laptop:hover {
   transform: translateY(-10px) scale(1.02);
   box-shadow: 
     0 30px 80px rgba(0, 255, 255, 0.2),
@@ -195,7 +195,7 @@
     inset 0 1px 0 rgba(255, 255, 255, 0.3);
 }
 
-.laptop-screen {
+.page-edtech .laptop-screen {
   width: 100%;
   height: 100%;
   background: linear-gradient(135deg, #1a1a2e, #16213e);
@@ -204,7 +204,7 @@
   position: relative;
 }
 
-.learning-interface {
+.page-edtech .learning-interface {
   width: 100%;
   height: 100%;
   display: flex;
@@ -212,7 +212,7 @@
   font-size: 10px;
 }
 
-.interface-header {
+.page-edtech .interface-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -221,12 +221,12 @@
   border-bottom: 1px solid rgba(0, 255, 255, 0.2);
 }
 
-.header-nav {
+.page-edtech .header-nav {
   display: flex;
   gap: 12px;
 }
 
-.learning-interface .nav-item {
+.page-edtech .learning-interface .nav-item {
   padding: 4px 8px;
   border-radius: 4px;
   color: rgba(255, 255, 255, 0.7);
@@ -236,17 +236,17 @@
   transition: all 0.2s ease;
 }
 
-.learning-interface .nav-item.active {
+.page-edtech .learning-interface .nav-item.active {
   background: rgba(0, 255, 255, 0.2);
   color: #00ffff;
 }
 
-.user-profile {
+.page-edtech .user-profile {
   display: flex;
   align-items: center;
 }
 
-.profile-avatar {
+.page-edtech .profile-avatar {
   width: 20px;
   height: 20px;
   border-radius: 50%;
@@ -257,7 +257,7 @@
   font-size: 10px;
 }
 
-.interface-body {
+.page-edtech .interface-body {
   flex: 1;
   padding: 12px;
   display: flex;
@@ -265,30 +265,30 @@
   gap: 12px;
 }
 
-.welcome-section {
+.page-edtech .welcome-section {
   text-align: center;
   margin-bottom: 8px;
 }
 
-.welcome-title {
+.page-edtech .welcome-title {
   color: #ffffff;
   font-size: 12px;
   font-weight: 600;
   margin-bottom: 4px;
 }
 
-.welcome-subtitle {
+.page-edtech .welcome-subtitle {
   color: rgba(255, 255, 255, 0.6);
   font-size: 8px;
 }
 
-.course-progress {
+.page-edtech .course-progress {
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
-.progress-item {
+.page-edtech .progress-item {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -297,26 +297,26 @@
   border-radius: 6px;
 }
 
-.course-icon {
+.page-edtech .course-icon {
   font-size: 12px;
   width: 16px;
   text-align: center;
 }
 
-.course-info {
+.page-edtech .course-info {
   flex: 1;
   display: flex;
   flex-direction: column;
   gap: 2px;
 }
 
-.course-name {
+.page-edtech .course-name {
   color: #ffffff;
   font-size: 8px;
   font-weight: 500;
 }
 
-.progress-bar {
+.page-edtech .progress-bar {
   width: 100%;
   height: 3px;
   background: rgba(255, 255, 255, 0.2);
@@ -324,26 +324,26 @@
   overflow: hidden;
 }
 
-.progress-fill {
+.page-edtech .progress-fill {
   height: 100%;
   background: linear-gradient(90deg, #00ffff, #8a2be2);
   border-radius: 2px;
   transition: width 0.3s ease;
 }
 
-.progress-text {
+.page-edtech .progress-text {
   color: rgba(255, 255, 255, 0.6);
   font-size: 6px;
 }
 
-.achievements {
+.page-edtech .achievements {
   display: flex;
   justify-content: center;
   gap: 8px;
   margin-top: 8px;
 }
 
-.achievement-badge {
+.page-edtech .achievement-badge {
   width: 20px;
   height: 20px;
   border-radius: 50%;
@@ -355,14 +355,14 @@
   border: 1px solid rgba(255, 215, 0, 0.3);
 }
 
-.floating-elements {
+.page-edtech .floating-elements {
   position: absolute;
   width: 100%;
   height: 100%;
   pointer-events: none;
 }
 
-.floating-book {
+.page-edtech .floating-book {
   position: absolute;
   top: 10%;
   right: -20%;
@@ -370,7 +370,7 @@
   animation: float 3s ease-in-out infinite;
 }
 
-.floating-graduation {
+.page-edtech .floating-graduation {
   position: absolute;
   bottom: 20%;
   left: -15%;
@@ -378,7 +378,7 @@
   animation: float 3s ease-in-out infinite 1s;
 }
 
-.floating-lightbulb {
+.page-edtech .floating-lightbulb {
   position: absolute;
   top: 60%;
   right: -10%;
@@ -391,7 +391,7 @@
   50% { transform: translateY(-10px); }
 }
 
-.hero-image-glow {
+.page-edtech .hero-image-glow {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -410,13 +410,13 @@
 }
 
 /* Hero Stats Section */
-.hero-stats-section {
+.page-edtech .hero-stats-section {
   padding: var(--spacing-2xl, 3rem) 0;
   background: linear-gradient(135deg, rgba(22, 33, 62, 0.95) 0%, rgba(15, 15, 35, 0.98) 100%);
   position: relative;
 }
 
-.hero-stats-section::before {
+.page-edtech .hero-stats-section::before {
   content: '';
   position: absolute;
   top: 0;
@@ -429,20 +429,20 @@
   pointer-events: none;
 }
 
-.hero-stats-section .hero-stats {
+.page-edtech .hero-stats-section .hero-stats {
   position: relative;
   z-index: 2;
 }
 
 /* Hero Actions Section */
-.hero-actions-section {
+.page-edtech .hero-actions-section {
   padding: var(--spacing-2xl, 3rem) 0;
   background: linear-gradient(135deg, rgba(15, 15, 35, 0.98) 0%, rgba(22, 33, 62, 0.95) 100%);
   text-align: center;
   position: relative;
 }
 
-.hero-actions-section::before {
+.page-edtech .hero-actions-section::before {
   content: '';
   position: absolute;
   top: 0;
@@ -455,12 +455,12 @@
   pointer-events: none;
 }
 
-.hero-actions-section .hero-actions {
+.page-edtech .hero-actions-section .hero-actions {
   position: relative;
   z-index: 2;
 }
 
-.stat-item {
+.page-edtech .stat-item {
   text-align: center;
   padding: 20px;
   background: rgba(255, 255, 255, 0.05);
@@ -470,13 +470,13 @@
   transition: all 0.3s ease;
 }
 
-.stat-item:hover {
+.page-edtech .stat-item:hover {
   transform: translateY(-5px);
   border-color: rgba(0, 255, 255, 0.5);
   box-shadow: 0 10px 30px rgba(0, 255, 255, 0.2);
 }
 
-.stat-number {
+.page-edtech .stat-number {
   display: block;
   font-size: 2.5rem;
   font-weight: 800;
@@ -484,24 +484,24 @@
   margin-bottom: 8px;
 }
 
-.stat-label {
+.page-edtech .stat-label {
   font-size: 14px;
   color: #b0b0b0;
   font-weight: 500;
 }
 
 /* Services Section */
-.edtech-services-section {
+.page-edtech .edtech-services-section {
   padding: 100px 0;
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0a0a0a 100%);
 }
 
-.section-header {
+.page-edtech .section-header {
   text-align: center;
   margin-bottom: 80px;
 }
 
-.section-title {
+.page-edtech .section-title {
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 20px;
@@ -511,7 +511,7 @@
   background-clip: text;
 }
 
-.section-subtitle {
+.page-edtech .section-subtitle {
   font-size: 1.1rem;
   color: #b0b0b0;
   max-width: 600px;
@@ -519,13 +519,13 @@
   line-height: 1.6;
 }
 
-.edtech-services-grid {
+.page-edtech .edtech-services-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
   gap: 30px;
 }
 
-.edtech-service-card {
+.page-edtech .edtech-service-card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(0, 255, 255, 0.2);
   border-radius: 20px;
@@ -534,37 +534,37 @@
   backdrop-filter: blur(10px);
 }
 
-.edtech-service-card:hover {
+.page-edtech .edtech-service-card:hover {
   transform: translateY(-10px);
   border-color: rgba(0, 255, 255, 0.5);
   box-shadow: 0 20px 40px rgba(0, 255, 255, 0.2);
 }
 
-.service-icon {
+.page-edtech .service-icon {
   font-size: 2.5rem;
   margin-bottom: 20px;
 }
 
-.service-title {
+.page-edtech .service-title {
   font-size: 1.4rem;
   font-weight: 700;
   margin-bottom: 15px;
   color: #00ffff;
 }
 
-.service-description {
+.page-edtech .service-description {
   color: #b0b0b0;
   line-height: 1.6;
   margin-bottom: 20px;
 }
 
-.service-features {
+.page-edtech .service-features {
   list-style: none;
   padding: 0;
   margin-bottom: 25px;
 }
 
-.service-feature {
+.page-edtech .service-feature {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -573,13 +573,13 @@
   font-size: 14px;
 }
 
-.feature-icon {
+.page-edtech .feature-icon {
   color: #00ffff;
   font-size: 12px;
   flex-shrink: 0;
 }
 
-.service-cta {
+.page-edtech .service-cta {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -590,33 +590,33 @@
   transition: all 0.3s ease;
 }
 
-.service-cta:hover {
+.page-edtech .service-cta:hover {
   color: #8a2be2;
   transform: translateX(5px);
 }
 
-.cta-icon {
+.page-edtech .cta-icon {
   font-size: 12px;
   transition: transform 0.3s ease;
 }
 
-.service-cta:hover .cta-icon {
+.page-edtech .service-cta:hover .cta-icon {
   transform: translateX(3px);
 }
 
 /* Portfolio Section */
-.edtech-portfolio-section {
+.page-edtech .edtech-portfolio-section {
   padding: 100px 0;
   background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
 }
 
-.edtech-portfolio-grid {
+.page-edtech .edtech-portfolio-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
   gap: 30px;
 }
 
-.portfolio-card {
+.page-edtech .portfolio-card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(0, 255, 255, 0.2);
   border-radius: 20px;
@@ -625,30 +625,30 @@
   backdrop-filter: blur(10px);
 }
 
-.portfolio-card:hover {
+.page-edtech .portfolio-card:hover {
   transform: translateY(-10px);
   border-color: rgba(0, 255, 255, 0.5);
   box-shadow: 0 20px 40px rgba(0, 255, 255, 0.2);
 }
 
-.portfolio-image {
+.page-edtech .portfolio-image {
   position: relative;
   height: 250px;
   overflow: hidden;
 }
 
-.portfolio-image img {
+.page-edtech .portfolio-image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform 0.3s ease;
 }
 
-.portfolio-card:hover .portfolio-image img {
+.page-edtech .portfolio-card:hover .portfolio-image img {
   transform: scale(1.1);
 }
 
-.portfolio-image-placeholder {
+.page-edtech .portfolio-image-placeholder {
   width: 100%;
   height: 100%;
   display: flex;
@@ -657,13 +657,13 @@
   background: rgba(0, 255, 255, 0.1);
 }
 
-.portfolio-overlay {
+.page-edtech .portfolio-overlay {
   position: absolute;
   top: 20px;
   left: 20px;
 }
 
-.portfolio-category {
+.page-edtech .portfolio-category {
   background: rgba(0, 255, 255, 0.2);
   color: #00ffff;
   padding: 8px 16px;
@@ -673,31 +673,31 @@
   backdrop-filter: blur(10px);
 }
 
-.portfolio-content {
+.page-edtech .portfolio-content {
   padding: 30px;
 }
 
-.portfolio-title {
+.page-edtech .portfolio-title {
   font-size: 1.5rem;
   font-weight: 700;
   margin-bottom: 15px;
   color: #00ffff;
 }
 
-.portfolio-description {
+.page-edtech .portfolio-description {
   color: #b0b0b0;
   line-height: 1.6;
   margin-bottom: 20px;
 }
 
-.portfolio-technologies {
+.page-edtech .portfolio-technologies {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 20px;
 }
 
-.tech-tag {
+.page-edtech .tech-tag {
   background: rgba(138, 43, 226, 0.2);
   color: #8a2be2;
   padding: 4px 12px;
@@ -706,13 +706,13 @@
   font-weight: 500;
 }
 
-.portfolio-results {
+.page-edtech .portfolio-results {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 10px;
 }
 
-.result-item {
+.page-edtech .result-item {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -720,25 +720,25 @@
   font-size: 13px;
 }
 
-.result-icon {
+.page-edtech .result-icon {
   color: #00ff00;
   font-size: 12px;
   flex-shrink: 0;
 }
 
 /* Technologies Section */
-.edtech-technologies-section {
+.page-edtech .edtech-technologies-section {
   padding: 100px 0;
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0a0a0a 100%);
 }
 
-.edtech-technologies-grid {
+.page-edtech .edtech-technologies-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 25px;
 }
 
-.tech-category-card {
+.page-edtech .tech-category-card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 215, 0, 0.2);
   border-radius: 15px;
@@ -747,25 +747,25 @@
   backdrop-filter: blur(10px);
 }
 
-.tech-category-card:hover {
+.page-edtech .tech-category-card:hover {
   transform: translateY(-5px);
   border-color: rgba(255, 215, 0, 0.5);
   box-shadow: 0 15px 30px rgba(255, 215, 0, 0.2);
 }
 
-.tech-category-title {
+.page-edtech .tech-category-title {
   font-size: 1.3rem;
   font-weight: 700;
   margin-bottom: 15px;
   color: #ffd700;
 }
 
-.tech-category-list {
+.page-edtech .tech-category-list {
   list-style: none;
   padding: 0;
 }
 
-.tech-category-item {
+.page-edtech .tech-category-item {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -775,25 +775,25 @@
   padding: 5px 0;
 }
 
-.tech-icon {
+.page-edtech .tech-icon {
   color: #ffd700;
   font-size: 12px;
   flex-shrink: 0;
 }
 
 /* Testimonials Section */
-.edtech-testimonials-section {
+.page-edtech .edtech-testimonials-section {
   padding: 100px 0;
   background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
 }
 
-.edtech-testimonials-grid {
+.page-edtech .edtech-testimonials-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
   gap: 30px;
 }
 
-.testimonial-card {
+.page-edtech .testimonial-card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(0, 255, 255, 0.2);
   border-radius: 20px;
@@ -803,25 +803,25 @@
   backdrop-filter: blur(10px);
 }
 
-.testimonial-card:hover {
+.page-edtech .testimonial-card:hover {
   transform: translateY(-10px);
   border-color: rgba(0, 255, 255, 0.5);
   box-shadow: 0 20px 40px rgba(0, 255, 255, 0.2);
 }
 
-.testimonial-rating {
+.page-edtech .testimonial-rating {
   display: flex;
   justify-content: center;
   gap: 5px;
   margin-bottom: 20px;
 }
 
-.star-icon {
+.page-edtech .star-icon {
   color: #ffd700;
   font-size: 18px;
 }
 
-.testimonial-text {
+.page-edtech .testimonial-text {
   font-style: italic;
   color: #e0e0e0;
   line-height: 1.6;
@@ -829,14 +829,14 @@
   font-size: 15px;
 }
 
-.testimonial-author {
+.page-edtech .testimonial-author {
   display: flex;
   align-items: center;
   gap: 15px;
   justify-content: center;
 }
 
-.author-avatar {
+.page-edtech .author-avatar {
   position: relative;
   width: 60px;
   height: 60px;
@@ -845,13 +845,13 @@
   border: 2px solid rgba(0, 255, 255, 0.3);
 }
 
-.author-avatar img {
+.page-edtech .author-avatar img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-.avatar-placeholder {
+.page-edtech .avatar-placeholder {
   width: 100%;
   height: 100%;
   display: flex;
@@ -861,35 +861,35 @@
   color: #00ffff;
 }
 
-.author-info {
+.page-edtech .author-info {
   text-align: left;
 }
 
-.author-name {
+.page-edtech .author-name {
   font-weight: 600;
   color: #00ffff!important;
   margin-bottom: 5px;
 }
 
-.author-company {
+.page-edtech .author-company {
   color: #b0b0b0;
   font-size: 14px;
 }
 
 /* CTA Section */
-.edtech-cta {
+.page-edtech .edtech-cta {
   padding: 100px 0;
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0a0a0a 100%);
   text-align: center;
 }
 
-.cta-content {
+.page-edtech .cta-content {
   max-width: 800px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
-.cta-title {
+.page-edtech .cta-title {
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 20px;
@@ -899,14 +899,14 @@
   background-clip: text;
 }
 
-.cta-subtitle {
+.page-edtech .cta-subtitle {
   font-size: 1.1rem;
   color: #b0b0b0;
   line-height: 1.6;
   margin-bottom: 40px;
 }
 
-.cta-actions {
+.page-edtech .cta-actions {
   display: flex;
   gap: 20px;
   justify-content: center;
@@ -915,114 +915,114 @@
 
 /* Responsive Design */
 @media (max-width: 768px) {
-  .edtech-hero-container {
+  .page-edtech .edtech-hero-container {
     grid-template-columns: 1fr;
     gap: var(--spacing-xl, 2rem);
     text-align: center;
   }
   
-  .edtech-hero-content {
+  .page-edtech .edtech-hero-content {
     text-align: center;
   }
   
-  .edtech-hero-title {
+  .page-edtech .edtech-hero-title {
     font-size: 2.5rem;
   }
   
-  .edtech-hero-subtitle {
+  .page-edtech .edtech-hero-subtitle {
     font-size: 1.1rem;
   }
   
-  .edtech-laptop {
+  .page-edtech .edtech-laptop {
     width: 300px;
     height: 190px;
   }
   
-  .hero-actions {
+  .page-edtech .hero-actions {
     flex-direction: column;
     align-items: center;
   }
   
-  .btn {
+  .page-edtech .btn {
     width: 100%;
     max-width: 300px;
     justify-content: center;
   }
   
-  .hero-stats {
+  .page-edtech .hero-stats {
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
   }
   
-  .section-title {
+  .page-edtech .section-title {
     font-size: 2rem;
   }
   
   .edtech-services-grid,
   .edtech-portfolio-grid,
   .edtech-technologies-grid,
-  .edtech-testimonials-grid {
+  .page-edtech .edtech-testimonials-grid {
     grid-template-columns: 1fr;
   }
   
-  .cta-actions {
+  .page-edtech .cta-actions {
     flex-direction: column;
     align-items: center;
   }
 
-  .portfolio-results {
+  .page-edtech .portfolio-results {
     grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 480px) {
-  .edtech-hero {
+  .page-edtech .edtech-hero {
     padding: 100px 0 60px;
   }
   
-  .edtech-hero-title {
+  .page-edtech .edtech-hero-title {
     font-size: 2rem;
   }
   
-  .hero-stats {
+  .page-edtech .hero-stats {
     grid-template-columns: 1fr;
   }
   
-  .stat-number {
+  .page-edtech .stat-number {
     font-size: 2rem;
   }
   
-  .section-title {
+  .page-edtech .section-title {
     font-size: 1.8rem;
   }
   
   .edtech-service-card,
   .portfolio-card,
   .tech-category-card,
-  .testimonial-card {
+  .page-edtech .testimonial-card {
     padding: 20px;
   }
 
-  .portfolio-image {
+  .page-edtech .portfolio-image {
     height: 200px;
   }
 }
 
 /* Container */
-.container {
+.page-edtech .container {
   max-width: 1366px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
 /* Service Cards Styling (matching AIDevelopment) */
-.edtech-services-section {
+.page-edtech .edtech-services-section {
   padding: var(--spacing-3xl) 0;
   background: linear-gradient(135deg, rgba(15, 15, 35, 0.98) 0%, rgba(22, 33, 62, 0.95) 100%);
   position: relative;
 }
 
-.edtech-services-section::before {
+.page-edtech .edtech-services-section::before {
   content: '';
   position: absolute;
   top: 0;
@@ -1035,7 +1035,7 @@
   pointer-events: none;
 }
 
-.services-grid {
+.page-edtech .services-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
   gap: var(--spacing-xl);
@@ -1043,7 +1043,7 @@
   z-index: 2;
 }
 
-.service-card {
+.page-edtech .service-card {
   padding: var(--spacing-xl);
   background: rgba(0, 255, 255, 0.02);
   border: 1px solid rgba(0, 255, 255, 0.1);
@@ -1052,14 +1052,14 @@
   backdrop-filter: blur(10px);
 }
 
-.service-card:hover {
+.page-edtech .service-card:hover {
   background: rgba(0, 255, 255, 0.05);
   border-color: rgba(0, 255, 255, 0.3);
   transform: translateY(-5px);
   box-shadow: 0 15px 30px rgba(0, 255, 255, 0.2);
 }
 
-.service-icon {
+.page-edtech .service-icon {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1073,30 +1073,30 @@
   transition: all var(--transition-normal);
 }
 
-.service-card:hover .service-icon {
+.page-edtech .service-card:hover .service-icon {
   transform: scale(1.1) rotate(5deg);
 }
 
-.service-title {
+.page-edtech .service-title {
   font-size: 1.4rem;
   font-weight: 700;
   color: #ffffff;
   margin-bottom: var(--spacing-md);
 }
 
-.service-description {
+.page-edtech .service-description {
   color: rgba(255, 255, 255, 0.8);
   line-height: 1.6;
   margin-bottom: var(--spacing-lg);
 }
 
-.service-features {
+.page-edtech .service-features {
   list-style: none;
   padding: 0;
   margin: 0 0 var(--spacing-lg) 0;
 }
 
-.service-feature {
+.page-edtech .service-feature {
   display: flex;
   align-items: center;
   gap: var(--spacing-sm);
@@ -1105,13 +1105,13 @@
   font-size: 0.9rem;
 }
 
-.service-feature .feature-icon {
+.page-edtech .service-feature .feature-icon {
   color: #00ffff;
   font-size: 0.8rem;
   flex-shrink: 0;
 }
 
-.service-cta {
+.page-edtech .service-cta {
   display: inline-flex;
   align-items: center;
   gap: var(--spacing-sm);
@@ -1127,7 +1127,7 @@
   overflow: hidden;
 }
 
-.service-cta::before {
+.page-edtech .service-cta::before {
   content: '';
   position: absolute;
   top: 0;
@@ -1138,20 +1138,20 @@
   transition: left 0.5s;
 }
 
-.service-cta:hover::before {
+.page-edtech .service-cta:hover::before {
   left: 100%;
 }
 
-.service-cta:hover {
+.page-edtech .service-cta:hover {
   transform: translateY(-2px);
   box-shadow: 0 10px 25px rgba(0, 255, 255, 0.3);
 }
 
-.cta-icon {
+.page-edtech .cta-icon {
   transition: transform var(--transition-normal);
 }
 
-.service-cta:hover .cta-icon {
+.page-edtech .service-cta:hover .cta-icon {
   transform: translateX(3px);
 }
 
@@ -1169,10 +1169,10 @@
   --transition-normal: 0.3s ease;
   --transition-slow: 0.5s ease;
 }
-.edtech-cta .cta-content {
+.page-edtech .edtech-cta .cta-content {
     display: block;
 }
 
-.edtech-cta .cta-content .cta-actions {
+.page-edtech .edtech-cta .cta-content .cta-actions {
     flex-direction: row;
 }

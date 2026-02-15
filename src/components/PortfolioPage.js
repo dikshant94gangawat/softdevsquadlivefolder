@@ -106,7 +106,7 @@ const PortfolioPage = () => {
   ];
 
   return (
-    <div className="portfolio-page">
+    <div className="portfolio-page page-portfolio">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

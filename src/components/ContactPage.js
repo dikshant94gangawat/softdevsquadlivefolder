@@ -183,7 +183,7 @@ const ContactPage = () => {
 
 
   return (
-    <div className="contact-page">
+    <div className="contact-page page-contact">
       {/* Hero Section */}
       <div className="contact-hero">
         <div className="contact-hero-background">

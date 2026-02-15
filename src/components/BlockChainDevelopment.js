@@ -206,7 +206,7 @@ const BlockChainDevelopment = () => {
   ];
 
   return (
-    <div className="blockchain-page">
+    <div className="blockchain-page page-blockchain-development">
       {/* Hero Section */}
       <div className="blockchain-hero">
         <div className="hero-background">

@@ -54,7 +54,7 @@ const CloudSolutionsPage = () => {
   ];
 
   return (
-    <div className="cloud-page">
+    <div className="cloud-page page-cloud-solutions">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

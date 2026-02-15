@@ -93,7 +93,7 @@ const PricingPage = () => {
   ];
 
   return (
-    <div className="pricing-page">
+    <div className="pricing-page page-pricing">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

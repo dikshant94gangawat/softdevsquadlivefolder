@@ -80,7 +80,7 @@ const OurTeamPage = () => {
   ];
 
   return (
-    <div className="our-team-page">
+    <div className="our-team-page page-our-team">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

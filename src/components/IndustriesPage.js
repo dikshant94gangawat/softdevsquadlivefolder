@@ -132,7 +132,7 @@ const IndustriesPage = () => {
   const businessIndustries = industries.filter(ind => ind.category === 'Business');
 
   return (
-    <div className="industries-page">
+    <div className="industries-page page-industries">
       {/* Hero Section */}
       <div className="industries-hero">
         <div className="industries-hero-background">

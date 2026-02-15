@@ -137,7 +137,7 @@ const BookDemo = () => {
 
   if (isBookingSubmitted) {
     return (
-      <div className="booking-page">
+      <div className="booking-page page-book-demo">
         <div className="booking-success-background">
           <div className="booking-success-pattern"></div>
           <div className="booking-success-glow"></div>
@@ -200,7 +200,7 @@ const BookDemo = () => {
   }
 
   return (
-    <div className="booking-page">
+    <div className="booking-page page-book-demo">
       {/* Background Effects */}
       <div className="booking-background">
         <div className="booking-pattern"></div>

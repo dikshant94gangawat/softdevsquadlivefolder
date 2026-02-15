@@ -53,7 +53,7 @@ const ITRecruitmentPage = () => {
   ];
 
   return (
-    <div className="it-recruitment-page">
+    <div className="it-recruitment-page page-it-recruitment">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

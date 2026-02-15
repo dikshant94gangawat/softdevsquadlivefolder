@@ -253,7 +253,7 @@ const HealthTechPage = () => {
   ];
 
   return (
-    <div className="healthtech-page">
+    <div className="healthtech-page page-healthtech">
       {/* Hero Section */}
       <div className="healthtech-hero">
         <div className="hero-background">

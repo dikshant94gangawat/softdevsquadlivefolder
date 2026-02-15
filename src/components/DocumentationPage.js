@@ -76,7 +76,7 @@ const DocumentationPage = () => {
   ];
 
   return (
-    <div className="documentation-page">
+    <div className="documentation-page page-documentation">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

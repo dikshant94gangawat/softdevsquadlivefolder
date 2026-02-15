@@ -201,7 +201,7 @@ const StartupsPage = () => {
   ];
 
   return (
-    <div className="startups-page">
+    <div className="startups-page page-startups">
       {/* Hero Section */}
       <div className="startups-hero">
         <div className="hero-background">

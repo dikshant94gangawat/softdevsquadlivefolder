@@ -92,7 +92,7 @@ const APIReferencePage = () => {
   ];
 
   return (
-    <div className="api-reference-page">
+    <div className="api-reference-page page-api-reference">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

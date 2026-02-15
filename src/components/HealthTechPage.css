@@ -1,5 +1,5 @@
 /* HealthTech Page Styles */
-.healthtech-page {
+.page-healthtech .healthtech-page {
   min-height: 100vh;
   background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
   color: #ffffff;
@@ -7,7 +7,7 @@
 }
 
 /* Hero Section */
-.healthtech-hero {
+.page-healthtech .healthtech-hero {
   position: relative;
   min-height: 100vh;
   display: flex;
@@ -17,7 +17,7 @@
   overflow: hidden;
 }
 
-.hero-background {
+.page-healthtech .hero-background {
   position: absolute;
   top: 0;
   left: 0;
@@ -26,7 +26,7 @@
   z-index: 1;
 }
 
-.hero-pattern {
+.page-healthtech .hero-pattern {
   position: absolute;
   top: 0;
   left: 0;
@@ -38,7 +38,7 @@
     radial-gradient(circle at 40% 40%, rgba(255, 215, 0, 0.05) 0%, transparent 50%);
 }
 
-.healthtech-hero-container {
+.page-healthtech .healthtech-hero-container {
   position: relative;
   z-index: 2;
   display: grid;
@@ -50,18 +50,18 @@
   padding: 0 20px;
 }
 
-.healthtech-hero-content {
+.page-healthtech .healthtech-hero-content {
   text-align: left;
 }
 
-.healthtech-hero-image {
+.page-healthtech .healthtech-hero-image {
   position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-.hero-badge {
+.page-healthtech .hero-badge {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -76,11 +76,11 @@
   backdrop-filter: blur(10px);
 }
 
-.badge-icon {
+.page-healthtech .badge-icon {
   font-size: 16px;
 }
 
-.healthtech-hero-title {
+.page-healthtech .healthtech-hero-title {
   font-size: 3.5rem;
   font-weight: 800;
   line-height: 1.2;
@@ -91,14 +91,14 @@
   background-clip: text;
 }
 
-.highlight {
+.page-healthtech .highlight {
   background: linear-gradient(135deg, #00ffff 0%, #8a2be2 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
-.healthtech-hero-subtitle {
+.page-healthtech .healthtech-hero-subtitle {
   font-size: 1.25rem;
   line-height: 1.6;
   color: #b0b0b0;
@@ -106,7 +106,7 @@
   max-width: 600px;
 }
 
-.hero-actions {
+.page-healthtech .hero-actions {
   display: flex;
   gap: 20px;
   justify-content: center;
@@ -114,7 +114,7 @@
   flex-wrap: wrap;
 }
 
-.btn {
+.page-healthtech .btn {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -129,35 +129,35 @@
   overflow: hidden;
 }
 
-.btn-primary {
+.page-healthtech .btn-primary {
   background: linear-gradient(135deg, #ffd700, #ffed4e);
   color: #000;
   box-shadow: 0 8px 32px rgba(255, 215, 0, 0.3);
 }
 
-.btn-primary:hover {
+.page-healthtech .btn-primary:hover {
   transform: translateY(-3px);
   box-shadow: 0 12px 40px rgba(255, 215, 0, 0.5);
 }
 
-.btn-outline {
+.page-healthtech .btn-outline {
   background: transparent;
   color: #00ffff;
   border: 2px solid #00ffff;
   backdrop-filter: blur(10px);
 }
 
-.btn-outline:hover {
+.page-healthtech .btn-outline:hover {
   background: rgba(0, 255, 255, 0.1);
   transform: translateY(-3px);
   box-shadow: 0 8px 32px rgba(0, 255, 255, 0.3);
 }
 
-.btn-icon {
+.page-healthtech .btn-icon {
   font-size: 18px;
 }
 
-.hero-stats {
+.page-healthtech .hero-stats {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 30px;
@@ -165,7 +165,7 @@
   margin: 0 auto;
 }
 
-.stat-item {
+.page-healthtech .stat-item {
   text-align: center;
   padding: 20px;
   background: rgba(255, 255, 255, 0.05);
@@ -175,13 +175,13 @@
   transition: all 0.3s ease;
 }
 
-.stat-item:hover {
+.page-healthtech .stat-item:hover {
   transform: translateY(-5px);
   border-color: rgba(0, 255, 255, 0.5);
   box-shadow: 0 10px 30px rgba(0, 255, 255, 0.2);
 }
 
-.stat-number {
+.page-healthtech .stat-number {
   display: block;
   font-size: 2.5rem;
   font-weight: 800;
@@ -189,14 +189,14 @@
   margin-bottom: 8px;
 }
 
-.stat-label {
+.page-healthtech .stat-label {
   font-size: 14px;
   color: #b0b0b0;
   font-weight: 500;
 }
 
 /* Healthcare Dashboard Visual */
-.hero-healthcare-visual {
+.page-healthtech .hero-healthcare-visual {
   position: relative;
   display: flex;
   justify-content: center;
@@ -205,7 +205,7 @@
   max-width: 500px;
 }
 
-.healthcare-dashboard {
+.page-healthtech .healthcare-dashboard {
   width: 100%;
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
   border: 1px solid rgba(255, 255, 255, 0.2);
@@ -216,13 +216,13 @@
   transition: all 0.3s ease;
 }
 
-.healthcare-dashboard:hover {
+.page-healthtech .healthcare-dashboard:hover {
   transform: translateY(-10px);
   box-shadow: 0 30px 80px rgba(0, 255, 255, 0.2);
   border-color: rgba(0, 255, 255, 0.3);
 }
 
-.dashboard-header {
+.page-healthtech .dashboard-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -231,13 +231,13 @@
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-.header-title {
+.page-healthtech .header-title {
   font-size: 1.2rem;
   font-weight: 600;
   color: #ffffff;
 }
 
-.header-status {
+.page-healthtech .header-status {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -245,7 +245,7 @@
   font-size: 0.9rem;
 }
 
-.status-dot {
+.page-healthtech .status-dot {
   width: 8px;
   height: 8px;
   border-radius: 50%;
@@ -258,19 +258,19 @@
   50% { opacity: 0.5; }
 }
 
-.dashboard-content {
+.page-healthtech .dashboard-content {
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
 
-.patient-stats {
+.page-healthtech .patient-stats {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 15px;
 }
 
-.stat-card {
+.page-healthtech .stat-card {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -280,7 +280,7 @@
   padding: 15px;
 }
 
-.stat-card .stat-icon {
+.page-healthtech .stat-card .stat-icon {
   width: 40px;
   height: 40px;
   border-radius: 50%;
@@ -292,11 +292,11 @@
   font-size: 1.2rem;
 }
 
-.stat-info {
+.page-healthtech .stat-info {
   flex: 1;
 }
 
-.stat-card .stat-number {
+.page-healthtech .stat-card .stat-number {
   font-size: 1.1rem;
   font-weight: 700;
   color: #ffffff;
@@ -304,39 +304,39 @@
   margin-bottom: 2px;
 }
 
-.stat-card .stat-label {
+.page-healthtech .stat-card .stat-label {
   font-size: 0.8rem;
   color: rgba(255, 255, 255, 0.7);
 }
 
-.health-chart {
+.page-healthtech .health-chart {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 12px;
   padding: 15px;
 }
 
-.chart-title {
+.page-healthtech .chart-title {
   font-size: 1rem;
   font-weight: 600;
   color: #ffffff;
   margin-bottom: 15px;
 }
 
-.chart-visualization {
+.page-healthtech .chart-visualization {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
 
-.chart-bars {
+.page-healthtech .chart-bars {
   display: flex;
   align-items: end;
   gap: 8px;
   height: 80px;
 }
 
-.chart-bar {
+.page-healthtech .chart-bar {
   flex: 1;
   background: linear-gradient(180deg, #00ffff, #8a2be2);
   border-radius: 2px;
@@ -344,49 +344,49 @@
   transition: all 0.3s ease;
 }
 
-.chart-bar:hover {
+.page-healthtech .chart-bar:hover {
   transform: scaleY(1.1);
   filter: brightness(1.2);
 }
 
-.chart-labels {
+.page-healthtech .chart-labels {
   display: flex;
   justify-content: space-between;
 }
 
-.chart-label {
+.page-healthtech .chart-label {
   font-size: 0.7rem;
   color: rgba(255, 255, 255, 0.6);
   text-align: center;
 }
 
-.recent-activity {
+.page-healthtech .recent-activity {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 12px;
   padding: 15px;
 }
 
-.activity-title {
+.page-healthtech .activity-title {
   font-size: 1rem;
   font-weight: 600;
   color: #ffffff;
   margin-bottom: 12px;
 }
 
-.activity-list {
+.page-healthtech .activity-list {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
 
-.activity-item {
+.page-healthtech .activity-item {
   display: flex;
   align-items: center;
   gap: 10px;
 }
 
-.activity-icon {
+.page-healthtech .activity-icon {
   width: 24px;
   height: 24px;
   border-radius: 50%;
@@ -398,12 +398,12 @@
   font-size: 0.8rem;
 }
 
-.activity-text {
+.page-healthtech .activity-text {
   font-size: 0.9rem;
   color: rgba(255, 255, 255, 0.8);
 }
 
-.hero-image-glow {
+.page-healthtech .hero-image-glow {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -422,13 +422,13 @@
 }
 
 /* Hero Stats Section */
-.hero-stats-section {
+.page-healthtech .hero-stats-section {
   padding: var(--spacing-2xl) 0;
   background: linear-gradient(135deg, rgba(22, 33, 62, 0.95) 0%, rgba(15, 15, 35, 0.98) 100%);
   position: relative;
 }
 
-.hero-stats-section::before {
+.page-healthtech .hero-stats-section::before {
   content: '';
   position: absolute;
   top: 0;
@@ -441,7 +441,7 @@
   pointer-events: none;
 }
 
-.hero-stats-section .hero-stats {
+.page-healthtech .hero-stats-section .hero-stats {
   position: relative;
   z-index: 2;
   justify-content: center;
@@ -449,14 +449,14 @@
 }
 
 /* Hero Actions Section */
-.hero-actions-section {
+.page-healthtech .hero-actions-section {
   padding: var(--spacing-2xl) 0;
   background: linear-gradient(135deg, rgba(15, 15, 35, 0.98) 0%, rgba(22, 33, 62, 0.95) 100%);
   text-align: center;
   position: relative;
 }
 
-.hero-actions-section::before {
+.page-healthtech .hero-actions-section::before {
   content: '';
   position: absolute;
   top: 0;
@@ -469,7 +469,7 @@
   pointer-events: none;
 }
 
-.hero-actions-section .hero-actions {
+.page-healthtech .hero-actions-section .hero-actions {
   position: relative;
   z-index: 2;
   justify-content: center;
@@ -477,17 +477,17 @@
 }
 
 /* Services Section */
-.healthtech-services-section {
+.page-healthtech .healthtech-services-section {
   padding: 100px 0;
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0a0a0a 100%);
 }
 
-.section-header {
+.page-healthtech .section-header {
   text-align: center;
   margin-bottom: 80px;
 }
 
-.section-title {
+.page-healthtech .section-title {
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 20px;
@@ -497,7 +497,7 @@
   background-clip: text;
 }
 
-.section-subtitle {
+.page-healthtech .section-subtitle {
   font-size: 1.1rem;
   color: #b0b0b0;
   max-width: 600px;
@@ -505,13 +505,13 @@
   line-height: 1.6;
 }
 
-.healthtech-services-grid {
+.page-healthtech .healthtech-services-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
   gap: 30px;
 }
 
-.healthtech-service-card {
+.page-healthtech .healthtech-service-card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(0, 255, 255, 0.2);
   border-radius: 20px;
@@ -520,37 +520,37 @@
   backdrop-filter: blur(10px);
 }
 
-.healthtech-service-card:hover {
+.page-healthtech .healthtech-service-card:hover {
   transform: translateY(-10px);
   border-color: rgba(0, 255, 255, 0.5);
   box-shadow: 0 20px 40px rgba(0, 255, 255, 0.2);
 }
 
-.service-icon {
+.page-healthtech .service-icon {
   font-size: 2.5rem;
   margin-bottom: 20px;
 }
 
-.service-title {
+.page-healthtech .service-title {
   font-size: 1.4rem;
   font-weight: 700;
   margin-bottom: 15px;
   color: #00ffff;
 }
 
-.service-description {
+.page-healthtech .service-description {
   color: #b0b0b0;
   line-height: 1.6;
   margin-bottom: 20px;
 }
 
-.service-features {
+.page-healthtech .service-features {
   list-style: none;
   padding: 0;
   margin-bottom: 25px;
 }
 
-.service-feature {
+.page-healthtech .service-feature {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -559,13 +559,13 @@
   font-size: 14px;
 }
 
-.feature-icon {
+.page-healthtech .feature-icon {
   color: #00ffff;
   font-size: 12px;
   flex-shrink: 0;
 }
 
-.service-cta {
+.page-healthtech .service-cta {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -576,33 +576,33 @@
   transition: all 0.3s ease;
 }
 
-.service-cta:hover {
+.page-healthtech .service-cta:hover {
   color: #8a2be2;
   transform: translateX(5px);
 }
 
-.cta-icon {
+.page-healthtech .cta-icon {
   font-size: 12px;
   transition: transform 0.3s ease;
 }
 
-.service-cta:hover .cta-icon {
+.page-healthtech .service-cta:hover .cta-icon {
   transform: translateX(3px);
 }
 
 /* Portfolio Section */
-.healthtech-portfolio-section {
+.page-healthtech .healthtech-portfolio-section {
   padding: 100px 0;
   background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
 }
 
-.healthtech-portfolio-grid {
+.page-healthtech .healthtech-portfolio-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
   gap: 30px;
 }
 
-.portfolio-card {
+.page-healthtech .portfolio-card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(0, 255, 255, 0.2);
   border-radius: 20px;
@@ -611,30 +611,30 @@
   backdrop-filter: blur(10px);
 }
 
-.portfolio-card:hover {
+.page-healthtech .portfolio-card:hover {
   transform: translateY(-10px);
   border-color: rgba(0, 255, 255, 0.5);
   box-shadow: 0 20px 40px rgba(0, 255, 255, 0.2);
 }
 
-.portfolio-image {
+.page-healthtech .portfolio-image {
   position: relative;
   height: 250px;
   overflow: hidden;
 }
 
-.portfolio-image img {
+.page-healthtech .portfolio-image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform 0.3s ease;
 }
 
-.portfolio-card:hover .portfolio-image img {
+.page-healthtech .portfolio-card:hover .portfolio-image img {
   transform: scale(1.1);
 }
 
-.portfolio-image-placeholder {
+.page-healthtech .portfolio-image-placeholder {
   width: 100%;
   height: 100%;
   display: flex;
@@ -643,13 +643,13 @@
   background: rgba(0, 255, 255, 0.1);
 }
 
-.portfolio-overlay {
+.page-healthtech .portfolio-overlay {
   position: absolute;
   top: 20px;
   left: 20px;
 }
 
-.portfolio-category {
+.page-healthtech .portfolio-category {
   background: rgba(0, 255, 255, 0.2);
   color: #00ffff;
   padding: 8px 16px;
@@ -659,31 +659,31 @@
   backdrop-filter: blur(10px);
 }
 
-.portfolio-content {
+.page-healthtech .portfolio-content {
   padding: 30px;
 }
 
-.portfolio-title {
+.page-healthtech .portfolio-title {
   font-size: 1.5rem;
   font-weight: 700;
   margin-bottom: 15px;
   color: #00ffff;
 }
 
-.portfolio-description {
+.page-healthtech .portfolio-description {
   color: #b0b0b0;
   line-height: 1.6;
   margin-bottom: 20px;
 }
 
-.portfolio-technologies {
+.page-healthtech .portfolio-technologies {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 20px;
 }
 
-.tech-tag {
+.page-healthtech .tech-tag {
   background: rgba(138, 43, 226, 0.2);
   color: #8a2be2;
   padding: 4px 12px;
@@ -692,13 +692,13 @@
   font-weight: 500;
 }
 
-.portfolio-results {
+.page-healthtech .portfolio-results {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 10px;
 }
 
-.result-item {
+.page-healthtech .result-item {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -706,25 +706,25 @@
   font-size: 13px;
 }
 
-.result-icon {
+.page-healthtech .result-icon {
   color: #00ff00;
   font-size: 12px;
   flex-shrink: 0;
 }
 
 /* Technologies Section */
-.healthtech-technologies-section {
+.page-healthtech .healthtech-technologies-section {
   padding: 100px 0;
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0a0a0a 100%);
 }
 
-.healthtech-technologies-grid {
+.page-healthtech .healthtech-technologies-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 25px;
 }
 
-.tech-category-card {
+.page-healthtech .tech-category-card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 215, 0, 0.2);
   border-radius: 15px;
@@ -733,25 +733,25 @@
   backdrop-filter: blur(10px);
 }
 
-.tech-category-card:hover {
+.page-healthtech .tech-category-card:hover {
   transform: translateY(-5px);
   border-color: rgba(255, 215, 0, 0.5);
   box-shadow: 0 15px 30px rgba(255, 215, 0, 0.2);
 }
 
-.tech-category-title {
+.page-healthtech .tech-category-title {
   font-size: 1.3rem;
   font-weight: 700;
   margin-bottom: 15px;
   color: #ffd700;
 }
 
-.tech-category-list {
+.page-healthtech .tech-category-list {
   list-style: none;
   padding: 0;
 }
 
-.tech-category-item {
+.page-healthtech .tech-category-item {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -761,25 +761,25 @@
   padding: 5px 0;
 }
 
-.tech-icon {
+.page-healthtech .tech-icon {
   color: #ffd700;
   font-size: 12px;
   flex-shrink: 0;
 }
 
 /* Testimonials Section */
-.healthtech-testimonials-section {
+.page-healthtech .healthtech-testimonials-section {
   padding: 100px 0;
   background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
 }
 
-.healthtech-testimonials-grid {
+.page-healthtech .healthtech-testimonials-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
   gap: 30px;
 }
 
-.testimonial-card {
+.page-healthtech .testimonial-card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(0, 255, 255, 0.2);
   border-radius: 20px;
@@ -789,25 +789,25 @@
   backdrop-filter: blur(10px);
 }
 
-.testimonial-card:hover {
+.page-healthtech .testimonial-card:hover {
   transform: translateY(-10px);
   border-color: rgba(0, 255, 255, 0.5);
   box-shadow: 0 20px 40px rgba(0, 255, 255, 0.2);
 }
 
-.testimonial-rating {
+.page-healthtech .testimonial-rating {
   display: flex;
   justify-content: center;
   gap: 5px;
   margin-bottom: 20px;
 }
 
-.star-icon {
+.page-healthtech .star-icon {
   color: #ffd700;
   font-size: 18px;
 }
 
-.testimonial-text {
+.page-healthtech .testimonial-text {
   font-style: italic;
   color: #e0e0e0;
   line-height: 1.6;
@@ -815,14 +815,14 @@
   font-size: 15px;
 }
 
-.testimonial-author {
+.page-healthtech .testimonial-author {
   display: flex;
   align-items: center;
   gap: 15px;
   justify-content: center;
 }
 
-.author-avatar {
+.page-healthtech .author-avatar {
   position: relative;
   width: 60px;
   height: 60px;
@@ -831,13 +831,13 @@
   border: 2px solid rgba(0, 255, 255, 0.3);
 }
 
-.author-avatar img {
+.page-healthtech .author-avatar img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-.avatar-placeholder {
+.page-healthtech .avatar-placeholder {
   width: 100%;
   height: 100%;
   display: flex;
@@ -847,35 +847,35 @@
   color: #00ffff;
 }
 
-.author-info {
+.page-healthtech .author-info {
   text-align: left;
 }
 
-.author-name {
+.page-healthtech .author-name {
   font-weight: 600;
   color: #00ffff;
   margin-bottom: 5px;
 }
 
-.author-company {
+.page-healthtech .author-company {
   color: #b0b0b0;
   font-size: 14px;
 }
 
 /* CTA Section */
-.healthtech-cta {
+.page-healthtech .healthtech-cta {
   padding: 100px 0;
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0a0a0a 100%);
   text-align: center;
 }
 
-.cta-content {
+.page-healthtech .cta-content {
   max-width: 800px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
-.cta-title {
+.page-healthtech .cta-title {
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 20px;
@@ -885,14 +885,14 @@
   background-clip: text;
 }
 
-.cta-subtitle {
+.page-healthtech .cta-subtitle {
   font-size: 1.1rem;
   color: #b0b0b0;
   line-height: 1.6;
   margin-bottom: 40px;
 }
 
-.cta-actions {
+.page-healthtech .cta-actions {
   display: flex;
   gap: 20px;
   justify-content: center;
@@ -901,114 +901,114 @@
 
 /* Responsive Design */
 @media (max-width: 768px) {
-  .healthtech-hero-container {
+  .page-healthtech .healthtech-hero-container {
     grid-template-columns: 1fr;
     gap: var(--spacing-xl);
     text-align: center;
   }
   
-  .healthtech-hero-content {
+  .page-healthtech .healthtech-hero-content {
     text-align: center;
   }
   
-  .healthtech-hero-title {
+  .page-healthtech .healthtech-hero-title {
     font-size: 2.5rem;
   }
   
-  .healthtech-hero-subtitle {
+  .page-healthtech .healthtech-hero-subtitle {
     font-size: 1.1rem;
   }
   
-  .hero-actions {
+  .page-healthtech .hero-actions {
     flex-direction: column;
     align-items: center;
   }
   
-  .healthcare-dashboard {
+  .page-healthtech .healthcare-dashboard {
     max-width: 400px;
     padding: 15px;
   }
   
-  .btn {
+  .page-healthtech .btn {
     width: 100%;
     max-width: 300px;
     justify-content: center;
   }
   
-  .hero-stats {
+  .page-healthtech .hero-stats {
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
   }
   
-  .section-title {
+  .page-healthtech .section-title {
     font-size: 2rem;
   }
   
   .healthtech-services-grid,
   .healthtech-portfolio-grid,
   .healthtech-technologies-grid,
-  .healthtech-testimonials-grid {
+  .page-healthtech .healthtech-testimonials-grid {
     grid-template-columns: 1fr;
   }
   
-  .cta-actions {
+  .page-healthtech .cta-actions {
     flex-direction: column;
     align-items: center;
   }
 
-  .portfolio-results {
+  .page-healthtech .portfolio-results {
     grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 480px) {
-  .healthtech-hero {
+  .page-healthtech .healthtech-hero {
     padding: 100px 0 60px;
   }
   
-  .healthtech-hero-title {
+  .page-healthtech .healthtech-hero-title {
     font-size: 2rem;
   }
   
-  .hero-stats {
+  .page-healthtech .hero-stats {
     grid-template-columns: 1fr;
   }
   
-  .stat-number {
+  .page-healthtech .stat-number {
     font-size: 2rem;
   }
   
-  .section-title {
+  .page-healthtech .section-title {
     font-size: 1.8rem;
   }
   
   .healthtech-service-card,
   .portfolio-card,
   .tech-category-card,
-  .testimonial-card {
+  .page-healthtech .testimonial-card {
     padding: 20px;
   }
 
-  .portfolio-image {
+  .page-healthtech .portfolio-image {
     height: 200px;
   }
 }
 
 /* Container */
-.container {
+.page-healthtech .container {
   max-width: 1366px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
 /* Service Cards Styling (matching AIDevelopment) */
-.healthtech-services-section {
+.page-healthtech .healthtech-services-section {
   padding: var(--spacing-3xl) 0;
   background: linear-gradient(135deg, rgba(15, 15, 35, 0.98) 0%, rgba(22, 33, 62, 0.95) 100%);
   position: relative;
 }
 
-.healthtech-services-section::before {
+.page-healthtech .healthtech-services-section::before {
   content: '';
   position: absolute;
   top: 0;
@@ -1021,7 +1021,7 @@
   pointer-events: none;
 }
 
-.services-grid {
+.page-healthtech .services-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
   gap: var(--spacing-xl);
@@ -1029,7 +1029,7 @@
   z-index: 2;
 }
 
-.service-card {
+.page-healthtech .service-card {
   padding: var(--spacing-xl);
   background: rgba(0, 255, 255, 0.02);
   border: 1px solid rgba(0, 255, 255, 0.1);
@@ -1038,14 +1038,14 @@
   backdrop-filter: blur(10px);
 }
 
-.service-card:hover {
+.page-healthtech .service-card:hover {
   background: rgba(0, 255, 255, 0.05);
   border-color: rgba(0, 255, 255, 0.3);
   transform: translateY(-5px);
   box-shadow: 0 15px 30px rgba(0, 255, 255, 0.2);
 }
 
-.service-icon {
+.page-healthtech .service-icon {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1059,30 +1059,30 @@
   transition: all var(--transition-normal);
 }
 
-.service-card:hover .service-icon {
+.page-healthtech .service-card:hover .service-icon {
   transform: scale(1.1) rotate(5deg);
 }
 
-.service-title {
+.page-healthtech .service-title {
   font-size: 1.4rem;
   font-weight: 700;
   color: #ffffff;
   margin-bottom: var(--spacing-md);
 }
 
-.service-description {
+.page-healthtech .service-description {
   color: rgba(255, 255, 255, 0.8);
   line-height: 1.6;
   margin-bottom: var(--spacing-lg);
 }
 
-.service-features {
+.page-healthtech .service-features {
   list-style: none;
   padding: 0;
   margin: 0 0 var(--spacing-lg) 0;
 }
 
-.service-feature {
+.page-healthtech .service-feature {
   display: flex;
   align-items: center;
   gap: var(--spacing-sm);
@@ -1091,13 +1091,13 @@
   font-size: 0.9rem;
 }
 
-.service-feature .feature-icon {
+.page-healthtech .service-feature .feature-icon {
   color: #00ffff;
   font-size: 0.8rem;
   flex-shrink: 0;
 }
 
-.service-cta {
+.page-healthtech .service-cta {
   display: inline-flex;
   align-items: center;
   gap: var(--spacing-sm);
@@ -1113,7 +1113,7 @@
   overflow: hidden;
 }
 
-.service-cta::before {
+.page-healthtech .service-cta::before {
   content: '';
   position: absolute;
   top: 0;
@@ -1124,20 +1124,20 @@
   transition: left 0.5s;
 }
 
-.service-cta:hover::before {
+.page-healthtech .service-cta:hover::before {
   left: 100%;
 }
 
-.service-cta:hover {
+.page-healthtech .service-cta:hover {
   transform: translateY(-2px);
   box-shadow: 0 10px 25px rgba(0, 255, 255, 0.3);
 }
 
-.cta-icon {
+.page-healthtech .cta-icon {
   transition: transform var(--transition-normal);
 }
 
-.service-cta:hover .cta-icon {
+.page-healthtech .service-cta:hover .cta-icon {
   transform: translateX(3px);
 }
 
@@ -1155,10 +1155,10 @@
   --transition-normal: 0.3s ease;
   --transition-slow: 0.5s ease;
 }
-.healthtech-cta .cta-content {
+.page-healthtech .healthtech-cta .cta-content {
     display: block;
 }
 
-.healthtech-cta .cta-content .cta-actions {
+.page-healthtech .healthtech-cta .cta-content .cta-actions {
     flex-direction: row;
 }

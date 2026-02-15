@@ -172,7 +172,7 @@ const SignIn = () => {
   };
 
   return (
-    <div className="signin-page">
+    <div className="signin-page page-signin">
       <div className="signin-container">
         {/* Header */}
         <div className="signin-header">

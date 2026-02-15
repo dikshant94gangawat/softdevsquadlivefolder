@@ -205,7 +205,7 @@ const SoftwareProductDevelopment = () => {
   ];
 
   return (
-    <div className="software-product-page">
+    <div className="software-product-page page-software-product-development">
       {/* Hero Section */}
       <div className="software-product-hero">
         <div className="hero-background">

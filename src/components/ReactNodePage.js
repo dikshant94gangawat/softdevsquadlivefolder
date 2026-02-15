@@ -72,7 +72,7 @@ const ReactNodePage = () => {
   ];
 
   return (
-    <div className="react-node-page">
+    <div className="react-node-page page-react-nodejs">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

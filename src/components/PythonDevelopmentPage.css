@@ -1,11 +1,11 @@
-.python-page {
+.page-python-development .python-page {
   min-height: 100vh;
   background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
   color: #ffffff;
   overflow-x: hidden;
 }
 
-.python-page .page-hero {
+.page-python-development .python-page .page-hero {
   position: relative;
   min-height: 80vh;
   display: flex;
@@ -15,7 +15,7 @@
   overflow: hidden;
 }
 
-.python-page .hero-background {
+.page-python-development .python-page .hero-background {
   position: absolute;
   top: 0;
   left: 0;
@@ -24,7 +24,7 @@
   z-index: 1;
 }
 
-.python-page .hero-pattern {
+.page-python-development .python-page .hero-pattern {
   position: absolute;
   top: 0;
   left: 0;
@@ -35,7 +35,7 @@
     radial-gradient(circle at 80% 20%, rgba(255, 111, 0, 0.1) 0%, transparent 50%);
 }
 
-.python-page .hero-container {
+.page-python-development .python-page .hero-container {
   position: relative;
   z-index: 2;
   max-width: 1200px;
@@ -44,7 +44,7 @@
   text-align: center;
 }
 
-.python-page .hero-badge {
+.page-python-development .python-page .hero-badge {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -59,11 +59,11 @@
   backdrop-filter: blur(10px);
 }
 
-.python-page .badge-icon {
+.page-python-development .python-page .badge-icon {
   font-size: 16px;
 }
 
-.python-page .hero-title {
+.page-python-development .python-page .hero-title {
   font-size: 3.5rem;
   font-weight: 800;
   line-height: 1.2;
@@ -74,14 +74,14 @@
   background-clip: text;
 }
 
-.python-page .highlight {
+.page-python-development .python-page .highlight {
   background: linear-gradient(135deg, #3776AB 0%, #FF6F00 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
-.python-page .hero-subtitle {
+.page-python-development .python-page .hero-subtitle {
   font-size: 1.25rem;
   line-height: 1.6;
   color: #b0b0b0;
@@ -91,14 +91,14 @@
   margin-right: auto;
 }
 
-.python-page .hero-actions {
+.page-python-development .python-page .hero-actions {
   display: flex;
   gap: 20px;
   justify-content: center;
   flex-wrap: wrap;
 }
 
-.python-page .btn {
+.page-python-development .python-page .btn {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -111,40 +111,40 @@
   border: 2px solid transparent;
 }
 
-.python-page .btn-primary {
+.page-python-development .python-page .btn-primary {
   background: linear-gradient(135deg, #3776AB, #FF6F00);
   color: #fff;
   box-shadow: 0 8px 32px rgba(55, 118, 171, 0.3);
 }
 
-.python-page .btn-primary:hover {
+.page-python-development .python-page .btn-primary:hover {
   transform: translateY(-3px);
   box-shadow: 0 12px 40px rgba(55, 118, 171, 0.5);
 }
 
-.python-page .btn-outline {
+.page-python-development .python-page .btn-outline {
   background: transparent;
   color: #3776AB;
   border: 2px solid #3776AB;
   backdrop-filter: blur(10px);
 }
 
-.python-page .btn-outline:hover {
+.page-python-development .python-page .btn-outline:hover {
   background: rgba(55, 118, 171, 0.1);
   transform: translateY(-3px);
   box-shadow: 0 8px 32px rgba(55, 118, 171, 0.3);
 }
 
-.python-page .btn-icon {
+.page-python-development .python-page .btn-icon {
   font-size: 18px;
 }
 
-.python-page .hero-stats-section {
+.page-python-development .python-page .hero-stats-section {
   padding: 60px 0;
   background: linear-gradient(135deg, rgba(22, 33, 62, 0.95) 0%, rgba(15, 15, 35, 0.98) 100%);
 }
 
-.python-page .hero-stats {
+.page-python-development .python-page .hero-stats {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 30px;
@@ -152,7 +152,7 @@
   margin: 0 auto;
 }
 
-.python-page .stat-item {
+.page-python-development .python-page .stat-item {
   text-align: center;
   padding: 20px;
   background: rgba(255, 255, 255, 0.05);
@@ -162,13 +162,13 @@
   transition: all 0.3s ease;
 }
 
-.python-page .stat-item:hover {
+.page-python-development .python-page .stat-item:hover {
   transform: translateY(-5px);
   border-color: rgba(55, 118, 171, 0.5);
   box-shadow: 0 10px 30px rgba(55, 118, 171, 0.2);
 }
 
-.python-page .stat-number {
+.page-python-development .python-page .stat-number {
   display: block;
   font-size: 2.5rem;
   font-weight: 800;
@@ -176,23 +176,23 @@
   margin-bottom: 8px;
 }
 
-.python-page .stat-label {
+.page-python-development .python-page .stat-label {
   font-size: 14px;
   color: #b0b0b0;
   font-weight: 500;
 }
 
-.python-page .services-section {
+.page-python-development .python-page .services-section {
   padding: 100px 0;
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0a0a0a 100%);
 }
 
-.python-page .section-header {
+.page-python-development .python-page .section-header {
   text-align: center;
   margin-bottom: 80px;
 }
 
-.python-page .section-title {
+.page-python-development .python-page .section-title {
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 20px;
@@ -202,7 +202,7 @@
   background-clip: text;
 }
 
-.python-page .section-subtitle {
+.page-python-development .python-page .section-subtitle {
   font-size: 1.1rem;
   color: #b0b0b0;
   max-width: 600px;
@@ -210,13 +210,13 @@
   line-height: 1.6;
 }
 
-.python-page .services-grid {
+.page-python-development .python-page .services-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
   gap: 30px;
 }
 
-.python-page .service-card {
+.page-python-development .python-page .service-card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(55, 118, 171, 0.2);
   border-radius: 20px;
@@ -225,37 +225,37 @@
   backdrop-filter: blur(10px);
 }
 
-.python-page .service-card:hover {
+.page-python-development .python-page .service-card:hover {
   transform: translateY(-10px);
   border-color: rgba(55, 118, 171, 0.5);
   box-shadow: 0 20px 40px rgba(55, 118, 171, 0.2);
 }
 
-.python-page .service-icon {
+.page-python-development .python-page .service-icon {
   font-size: 2.5rem;
   margin-bottom: 20px;
 }
 
-.python-page .service-title {
+.page-python-development .python-page .service-title {
   font-size: 1.4rem;
   font-weight: 700;
   margin-bottom: 15px;
   color: #3776AB;
 }
 
-.python-page .service-description {
+.page-python-development .python-page .service-description {
   color: #b0b0b0;
   line-height: 1.6;
   margin-bottom: 20px;
 }
 
-.python-page .service-features {
+.page-python-development .python-page .service-features {
   list-style: none;
   padding: 0;
   margin-bottom: 25px;
 }
 
-.python-page .service-feature {
+.page-python-development .python-page .service-feature {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -264,13 +264,13 @@
   font-size: 14px;
 }
 
-.python-page .feature-icon {
+.page-python-development .python-page .feature-icon {
   color: #3776AB;
   font-size: 12px;
   flex-shrink: 0;
 }
 
-.python-page .service-cta {
+.page-python-development .python-page .service-cta {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -281,33 +281,33 @@
   transition: all 0.3s ease;
 }
 
-.python-page .service-cta:hover {
+.page-python-development .python-page .service-cta:hover {
   color: #FF6F00;
   transform: translateX(5px);
 }
 
-.python-page .cta-icon {
+.page-python-development .python-page .cta-icon {
   font-size: 12px;
   transition: transform 0.3s ease;
 }
 
-.python-page .service-cta:hover .cta-icon {
+.page-python-development .python-page .service-cta:hover .cta-icon {
   transform: translateX(3px);
 }
 
-.python-page .cta-section {
+.page-python-development .python-page .cta-section {
   padding: 100px 0;
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0a0a0a 100%);
   text-align: center;
 }
 
-.python-page .cta-content {
+.page-python-development .python-page .cta-content {
   max-width: 800px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
-.python-page .cta-title {
+.page-python-development .python-page .cta-title {
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 20px;
@@ -317,100 +317,100 @@
   background-clip: text;
 }
 
-.python-page .cta-subtitle {
+.page-python-development .python-page .cta-subtitle {
   font-size: 1.1rem;
   color: #b0b0b0;
   line-height: 1.6;
   margin-bottom: 40px;
 }
 
-.python-page .cta-actions {
+.page-python-development .python-page .cta-actions {
   display: flex;
   gap: 20px;
   justify-content: center;
   flex-wrap: wrap;
 }
 
-.python-page .container {
+.page-python-development .python-page .container {
   max-width: 1366px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
 @media (max-width: 768px) {
-  .python-page .hero-title {
+  .page-python-development .python-page .hero-title {
     font-size: 2.5rem;
   }
   
-  .python-page .hero-subtitle {
+  .page-python-development .python-page .hero-subtitle {
     font-size: 1.1rem;
   }
   
-  .python-page .hero-actions {
+  .page-python-development .python-page .hero-actions {
     flex-direction: column;
     align-items: center;
   }
   
-  .python-page .btn {
+  .page-python-development .python-page .btn {
     width: 100%;
     max-width: 300px;
     justify-content: center;
   }
   
-  .python-page .hero-stats {
+  .page-python-development .python-page .hero-stats {
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
   }
   
-  .python-page .section-title {
+  .page-python-development .python-page .section-title {
     font-size: 2rem;
   }
   
-  .python-page .services-grid {
+  .page-python-development .python-page .services-grid {
     grid-template-columns: 1fr;
   }
   
-  .python-page .cta-actions {
+  .page-python-development .python-page .cta-actions {
     flex-direction: column;
     align-items: center;
   }
   
-  .python-page .cta-title {
+  .page-python-development .python-page .cta-title {
     font-size: 2rem;
   }
 }
 
 @media (max-width: 480px) {
-  .python-page .page-hero {
+  .page-python-development .python-page .page-hero {
     padding: 100px 0 60px;
   }
   
-  .python-page .hero-title {
+  .page-python-development .python-page .hero-title {
     font-size: 2rem;
   }
   
-  .python-page .hero-stats {
+  .page-python-development .python-page .hero-stats {
     grid-template-columns: 1fr;
   }
   
-  .python-page .stat-number {
+  .page-python-development .python-page .stat-number {
     font-size: 2rem;
   }
   
-  .python-page .section-title {
+  .page-python-development .python-page .section-title {
     font-size: 1.8rem;
   }
   
-  .python-page .service-card {
+  .page-python-development .python-page .service-card {
     padding: 20px;
   }
 }
 
 
-.python-page .cta-section .cta-content {
+.page-python-development .python-page .cta-section .cta-content {
     display: block;
 }
 
-.python-page .cta-section .cta-content .cta-actions {
+.page-python-development .python-page .cta-section .cta-content .cta-actions {
     flex-direction: row;
 }

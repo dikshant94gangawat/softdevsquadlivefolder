@@ -53,7 +53,7 @@ const ReactNativePage = () => {
   ];
 
   return (
-    <div className="react-native-page">
+    <div className="react-native-page page-react-native">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

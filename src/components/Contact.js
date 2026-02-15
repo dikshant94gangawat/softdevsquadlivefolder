@@ -109,7 +109,7 @@ const Contact = () => {
   ];
 
   return (
-    <section id="contact" className="contact section">
+    <section id="contact" className="contact section page-contact">
       <div className="container">
         <div className="contact-header text-center">
           <h2 className="section-title fade-in">

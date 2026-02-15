@@ -257,7 +257,7 @@ const AIDevelopment = () => {
   ];
 
   return (
-    <div className={mapClasses(styles, 'ai-development-page')}>
+    <div className={mapClasses(styles, 'ai-development-page') + ' page-ai-development'}>
       {/* Hero Section */}
       <div className={mapClasses(styles, 'ai-hero')}>
         <div className="ai-hero-background">

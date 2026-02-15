@@ -112,7 +112,7 @@ const ServicesPage = () => {
   ];
 
   return (
-    <div className={mapClasses(styles, 'services-page')}>
+    <div className={mapClasses(styles, 'services-page') + ' page-services'}>
       {/* Hero Section */}
       <div className="services-hero">
         <div className="services-hero-background">

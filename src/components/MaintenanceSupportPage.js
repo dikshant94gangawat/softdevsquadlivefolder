@@ -53,7 +53,7 @@ const MaintenanceSupportPage = () => {
   ];
 
   return (
-    <div className="maintenance-support-page">
+    <div className="maintenance-support-page page-maintenance-support">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

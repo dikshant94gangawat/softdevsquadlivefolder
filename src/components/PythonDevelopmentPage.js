@@ -53,7 +53,7 @@ const PythonDevelopmentPage = () => {
   ];
 
   return (
-    <div className="python-page">
+    <div className="python-page page-python-development">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

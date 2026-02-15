@@ -366,7 +366,7 @@ const FullStackDevelopment = () => {
   ];
 
   return (
-    <div className="fullstack-development-page">
+    <div className="fullstack-development-page page-full-stack-development">
       {/* Hero Section */}
       <div className="fullstack-hero">
         <div className="fullstack-hero-background">

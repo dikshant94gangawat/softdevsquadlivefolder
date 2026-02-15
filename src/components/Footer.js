@@ -67,7 +67,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="footer">
+    <footer className="footer page-footer">
       <div className="container">
         <div className="footer-main">
           <div className="footer-brand">

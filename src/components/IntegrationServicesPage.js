@@ -252,7 +252,7 @@ const IntegrationServicesPage = () => {
   ];
 
   return (
-    <div className="integration-services-page">
+    <div className="integration-services-page page-integration-services">
       {/* Hero Section */}
       <div className="integration-services-hero">
         <div className="hero-background">

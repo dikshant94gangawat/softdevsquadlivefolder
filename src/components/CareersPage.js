@@ -70,7 +70,7 @@ const CareersPage = () => {
   ];
 
   return (
-    <div className="careers-page">
+    <div className="careers-page page-careers">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

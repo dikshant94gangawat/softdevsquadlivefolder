@@ -108,7 +108,7 @@ const PrivacyPage = () => {
   });
 
   return (
-    <div className="privacy-page">
+    <div className="privacy-page page-privacy">
       {/* Hero Section */}
       <div className="privacy-hero">
         <div className="privacy-hero-background">

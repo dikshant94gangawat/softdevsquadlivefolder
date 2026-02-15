@@ -256,7 +256,7 @@ const FinTechPage = () => {
   ];
 
   return (
-    <div className="fintech-page">
+    <div className="fintech-page page-fintech">
       {/* Hero Section */}
       <div className="fintech-hero">
         <div className="hero-background">

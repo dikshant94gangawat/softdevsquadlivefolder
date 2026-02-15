@@ -252,7 +252,7 @@ const CustomSolutionsPage = () => {
   ];
 
   return (
-    <div className="custom-solutions-page">
+    <div className="custom-solutions-page page-custom-solutions">
       {/* Hero Section */}
       <div className="custom-solutions-hero">
         <div className="hero-background">

@@ -48,7 +48,7 @@ const MissionVisionPage = () => {
   ];
 
   return (
-    <div className="mission-vision-page">
+    <div className="mission-vision-page page-mission-vision">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

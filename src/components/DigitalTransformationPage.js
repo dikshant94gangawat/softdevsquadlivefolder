@@ -53,7 +53,7 @@ const DigitalTransformationPage = () => {
   ];
 
   return (
-    <div className="digital-transformation-page">
+    <div className="digital-transformation-page page-digital-transformation">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>

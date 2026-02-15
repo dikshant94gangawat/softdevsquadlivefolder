@@ -3,6 +3,7 @@ import styles from './Hero.module.css';
 import { mapClasses } from '../utils/cssMapper';
 import Link from 'next/link';
 import { FaRocket, FaArrowRight, FaPlay } from 'react-icons/fa';
+import heroBanner from '../images/Generated_image.png.png';
 
 
 const Hero = () => {
@@ -16,7 +17,7 @@ const Hero = () => {
   return (
     <section id="home" className="hero bg-pattern">
       <div className="hero-background">
-        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=1920&h=1080&fit=crop&crop=center" alt="Technology Background" className="hero-bg-image" />
+        <img src={heroBanner.src || heroBanner} alt="Modern tech office - SoftDevSquad" className="hero-bg-image" />
         <div className="hero-overlay"></div>
       </div>
       <div className="container">
@@ -28,14 +29,12 @@ const Hero = () => {
             </div>
             
             <h1 className="hero-title fade-in">
-              Transform Your Ideas Into 
+              Transform Your Ideas Into{' '}
               <span className="gradient-text" data-text=" Digital Solutions"> Digital Solutions</span>
             </h1>
             
             <p className="hero-description slide-up">
-              From stunning mobile apps to powerful websites, we bring your digital vision to life. 
-              Our expert team crafts innovative solutions with cutting-edge technologies, 
-              delivering premium quality and exceptional user experiences that drive business growth.
+              AI-powered web and mobile app development company blending intelligent automation with expert human craftsmanship to deliver custom websites, smart applications, and scalable digital solutions that drive business growth.
             </p>
             
             <div className="hero-stats slide-up">
@@ -94,8 +93,8 @@ const Hero = () => {
             <div className="hero-image-container">
               <div className="hero-image-main">
                 <img 
-                  src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop&crop=center" 
-                  alt="Modern Technology Solutions" 
+                  src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=600&fit=crop&crop=center" 
+                  alt="Professional coding and development" 
                   className="hero-main-image"
                   onError={(e) => {
                     e.target.style.display = 'none';
@@ -109,8 +108,20 @@ const Hero = () => {
               <div className="hero-image-grid">
                 <div className="grid-item grid-item-1">
                   <img 
-                    src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=300&fit=crop&crop=center" 
-                    alt="Mobile Development" 
+                    src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=300&fit=crop&crop=center" 
+                    alt="AI agent development" 
+                    className="grid-image"
+                    onError={(e) => {
+                      e.target.style.display = 'none';
+                      e.target.nextSibling.style.display = 'block';
+                    }}
+                  />
+                  <div className="grid-image-fallback" style={{display: 'none'}}>🤖</div>
+                </div>
+                <div className="grid-item grid-item-2">
+                  <img 
+                    src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=300&fit=crop&crop=center" 
+                    alt="Dating and mobile app development" 
                     className="grid-image"
                     onError={(e) => {
                       e.target.style.display = 'none';
@@ -119,29 +130,17 @@ const Hero = () => {
                   />
                   <div className="grid-image-fallback" style={{display: 'none'}}>📱</div>
                 </div>
-                <div className="grid-item grid-item-2">
-                  <img 
-                    src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=400&h=300&fit=crop&crop=center" 
-                    alt="Web Development" 
-                    className="grid-image"
-                    onError={(e) => {
-                      e.target.style.display = 'none';
-                      e.target.nextSibling.style.display = 'block';
-                    }}
-                  />
-                  <div className="grid-image-fallback" style={{display: 'none'}}>💻</div>
-                </div>
                 <div className="grid-item grid-item-3">
                   <img 
-                    src="https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=400&h=300&fit=crop&crop=center" 
-                    alt="Cloud Solutions" 
+                    src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400&h=300&fit=crop&crop=center" 
+                    alt="Recruitment and team building" 
                     className="grid-image"
                     onError={(e) => {
                       e.target.style.display = 'none';
                       e.target.nextSibling.style.display = 'block';
                     }}
                   />
-                  <div className="grid-image-fallback" style={{display: 'none'}}>☁️</div>
+                  <div className="grid-image-fallback" style={{display: 'none'}}>👥</div>
                 </div>
               </div>
             </div>

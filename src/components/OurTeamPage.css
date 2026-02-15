@@ -1,11 +1,11 @@
-.our-team-page {
+.page-our-team .our-team-page {
   min-height: 100vh;
   background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
   color: #ffffff;
   overflow-x: hidden;
 }
 
-.page-hero {
+.page-our-team .page-hero {
   position: relative;
   min-height: 80vh;
   display: flex;
@@ -15,7 +15,7 @@
   overflow: hidden;
 }
 
-.hero-background {
+.page-our-team .hero-background {
   position: absolute;
   top: 0;
   left: 0;
@@ -24,7 +24,7 @@
   z-index: 1;
 }
 
-.hero-pattern {
+.page-our-team .hero-pattern {
   position: absolute;
   top: 0;
   left: 0;
@@ -35,7 +35,7 @@
     radial-gradient(circle at 80% 20%, rgba(51, 153, 51, 0.1) 0%, transparent 50%);
 }
 
-.hero-container {
+.page-our-team .hero-container {
   position: relative;
   z-index: 2;
   max-width: 1200px;
@@ -44,7 +44,7 @@
   text-align: center;
 }
 
-.hero-badge {
+.page-our-team .hero-badge {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -59,11 +59,11 @@
   backdrop-filter: blur(10px);
 }
 
-.badge-icon {
+.page-our-team .badge-icon {
   font-size: 16px;
 }
 
-.hero-title {
+.page-our-team .hero-title {
   font-size: 3.5rem;
   font-weight: 800;
   line-height: 1.2;
@@ -74,14 +74,14 @@
   background-clip: text;
 }
 
-.highlight {
+.page-our-team .highlight {
   background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
-.hero-subtitle {
+.page-our-team .hero-subtitle {
   font-size: 1.25rem;
   line-height: 1.6;
   color: #b0b0b0;
@@ -91,14 +91,14 @@
   margin-right: auto;
 }
 
-.hero-actions {
+.page-our-team .hero-actions {
   display: flex;
   gap: 20px;
   justify-content: center;
   flex-wrap: wrap;
 }
 
-.btn {
+.page-our-team .btn {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -111,40 +111,40 @@
   border: 2px solid transparent;
 }
 
-.btn-primary {
+.page-our-team .btn-primary {
   background: linear-gradient(135deg, #3b82f6, #8b5cf6);
   color: #000;
   box-shadow: 0 8px 32px rgba(59, 130, 246, 0.3);
 }
 
-.btn-primary:hover {
+.page-our-team .btn-primary:hover {
   transform: translateY(-3px);
   box-shadow: 0 12px 40px rgba(59, 130, 246, 0.5);
 }
 
-.btn-outline {
+.page-our-team .btn-outline {
   background: transparent;
   color: #3b82f6;
   border: 2px solid #3b82f6;
   backdrop-filter: blur(10px);
 }
 
-.btn-outline:hover {
+.page-our-team .btn-outline:hover {
   background: rgba(59, 130, 246, 0.1);
   transform: translateY(-3px);
   box-shadow: 0 8px 32px rgba(59, 130, 246, 0.3);
 }
 
-.btn-icon {
+.page-our-team .btn-icon {
   font-size: 18px;
 }
 
-.hero-stats-section {
+.page-our-team .hero-stats-section {
   padding: 60px 0;
   background: linear-gradient(135deg, rgba(22, 33, 62, 0.95) 0%, rgba(15, 15, 35, 0.98) 100%);
 }
 
-.hero-stats {
+.page-our-team .hero-stats {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 30px;
@@ -152,7 +152,7 @@
   margin: 0 auto;
 }
 
-.stat-item {
+.page-our-team .stat-item {
   text-align: center;
   padding: 20px;
   background: rgba(255, 255, 255, 0.05);
@@ -162,13 +162,13 @@
   transition: all 0.3s ease;
 }
 
-.stat-item:hover {
+.page-our-team .stat-item:hover {
   transform: translateY(-5px);
   border-color: rgba(59, 130, 246, 0.5);
   box-shadow: 0 10px 30px rgba(59, 130, 246, 0.2);
 }
 
-.stat-number {
+.page-our-team .stat-number {
   display: block;
   font-size: 2.5rem;
   font-weight: 800;
@@ -176,23 +176,23 @@
   margin-bottom: 8px;
 }
 
-.stat-label {
+.page-our-team .stat-label {
   font-size: 14px;
   color: #b0b0b0;
   font-weight: 500;
 }
 
-.services-section {
+.page-our-team .services-section {
   padding: 100px 0;
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0a0a0a 100%);
 }
 
-.section-header {
+.page-our-team .section-header {
   text-align: center;
   margin-bottom: 80px;
 }
 
-.section-title {
+.page-our-team .section-title {
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 20px;
@@ -202,7 +202,7 @@
   background-clip: text;
 }
 
-.section-subtitle {
+.page-our-team .section-subtitle {
   font-size: 1.1rem;
   color: #b0b0b0;
   max-width: 600px;
@@ -210,13 +210,13 @@
   line-height: 1.6;
 }
 
-.services-grid {
+.page-our-team .services-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
   gap: 30px;
 }
 
-.service-card {
+.page-our-team .service-card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(59, 130, 246, 0.2);
   border-radius: 20px;
@@ -225,37 +225,37 @@
   backdrop-filter: blur(10px);
 }
 
-.service-card:hover {
+.page-our-team .service-card:hover {
   transform: translateY(-10px);
   border-color: rgba(59, 130, 246, 0.5);
   box-shadow: 0 20px 40px rgba(59, 130, 246, 0.2);
 }
 
-.service-icon {
+.page-our-team .service-icon {
   font-size: 2.5rem;
   margin-bottom: 20px;
 }
 
-.service-title {
+.page-our-team .service-title {
   font-size: 1.4rem;
   font-weight: 700;
   margin-bottom: 15px;
   color: #3b82f6;
 }
 
-.service-description {
+.page-our-team .service-description {
   color: #b0b0b0;
   line-height: 1.6;
   margin-bottom: 20px;
 }
 
-.service-features {
+.page-our-team .service-features {
   list-style: none;
   padding: 0;
   margin-bottom: 25px;
 }
 
-.service-feature {
+.page-our-team .service-feature {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -264,13 +264,13 @@
   font-size: 14px;
 }
 
-.feature-icon {
+.page-our-team .feature-icon {
   color: #3b82f6;
   font-size: 12px;
   flex-shrink: 0;
 }
 
-.service-cta {
+.page-our-team .service-cta {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -281,32 +281,32 @@
   transition: all 0.3s ease;
 }
 
-.service-cta:hover {
+.page-our-team .service-cta:hover {
   color: #8b5cf6;
   transform: translateX(5px);
 }
 
-.cta-icon {
+.page-our-team .cta-icon {
   font-size: 12px;
   transition: transform 0.3s ease;
 }
 
-.service-cta:hover .cta-icon {
+.page-our-team .service-cta:hover .cta-icon {
   transform: translateX(3px);
 }
 
-.technologies-section {
+.page-our-team .technologies-section {
   padding: 100px 0;
   background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
 }
 
-.technologies-grid {
+.page-our-team .technologies-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 25px;
 }
 
-.tech-card {
+.page-our-team .tech-card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(59, 130, 246, 0.2);
   border-radius: 15px;
@@ -320,36 +320,36 @@
   gap: 15px;
 }
 
-.tech-card:hover {
+.page-our-team .tech-card:hover {
   transform: translateY(-5px);
   border-color: rgba(59, 130, 246, 0.5);
   box-shadow: 0 15px 30px rgba(59, 130, 246, 0.2);
 }
 
-.tech-icon {
+.page-our-team .tech-icon {
   font-size: 3rem;
   color: #3b82f6;
 }
 
-.tech-name {
+.page-our-team .tech-name {
   font-size: 1.1rem;
   font-weight: 600;
   color: #ffffff;
 }
 
-.cta-section {
+.page-our-team .cta-section {
   padding: 100px 0;
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0a0a0a 100%);
   text-align: center;
 }
 
-.cta-content {
+.page-our-team .cta-content {
   max-width: 800px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
-.cta-title {
+.page-our-team .cta-title {
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 20px;
@@ -359,110 +359,110 @@
   background-clip: text;
 }
 
-.cta-subtitle {
+.page-our-team .cta-subtitle {
   font-size: 1.1rem;
   color: #b0b0b0;
   line-height: 1.6;
   margin-bottom: 40px;
 }
 
-.cta-actions {
+.page-our-team .cta-actions {
   display: flex;
   gap: 20px;
   justify-content: center;
   flex-wrap: wrap;
 }
 
-.container {
+.page-our-team .container {
   max-width: 1366px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
 @media (max-width: 768px) {
-  .hero-title {
+  .page-our-team .hero-title {
     font-size: 2.5rem;
   }
   
-  .hero-subtitle {
+  .page-our-team .hero-subtitle {
     font-size: 1.1rem;
   }
   
-  .hero-actions {
+  .page-our-team .hero-actions {
     flex-direction: column;
     align-items: center;
   }
   
-  .btn {
+  .page-our-team .btn {
     width: 100%;
     max-width: 300px;
     justify-content: center;
   }
   
-  .hero-stats {
+  .page-our-team .hero-stats {
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
   }
   
-  .section-title {
+  .page-our-team .section-title {
     font-size: 2rem;
   }
   
   .services-grid,
-  .technologies-grid {
+  .page-our-team .technologies-grid {
     grid-template-columns: 1fr;
   }
   
-  .cta-actions {
+  .page-our-team .cta-actions {
     flex-direction: column;
     align-items: center;
   }
   
-  .cta-title {
+  .page-our-team .cta-title {
     font-size: 2rem;
   }
 }
 
 @media (max-width: 480px) {
-  .page-hero {
+  .page-our-team .page-hero {
     padding: 100px 0 60px;
   }
   
-  .hero-title {
+  .page-our-team .hero-title {
     font-size: 2rem;
   }
   
-  .hero-stats {
+  .page-our-team .hero-stats {
     grid-template-columns: 1fr;
   }
   
-  .stat-number {
+  .page-our-team .stat-number {
     font-size: 2rem;
   }
   
-  .section-title {
+  .page-our-team .section-title {
     font-size: 1.8rem;
   }
   
   .service-card,
-  .tech-card {
+  .page-our-team .tech-card {
     padding: 20px;
   }
 }
 
 
-.team-section {
+.page-our-team .team-section {
   padding: 100px 0;
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0a0a0a 100%);
 }
 
-.team-grid {
+.page-our-team .team-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 30px;
 }
 
-.team-card {
+.page-our-team .team-card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(59, 130, 246, 0.2);
   border-radius: 20px;
@@ -472,13 +472,13 @@
   backdrop-filter: blur(10px);
 }
 
-.team-card:hover {
+.page-our-team .team-card:hover {
   transform: translateY(-10px);
   border-color: rgba(59, 130, 246, 0.5);
   box-shadow: 0 20px 40px rgba(59, 130, 246, 0.2);
 }
 
-.team-image {
+.page-our-team .team-image {
   width: 150px;
   height: 150px;
   margin: 0 auto 20px;
@@ -487,13 +487,13 @@
   border: 3px solid rgba(59, 130, 246, 0.3);
 }
 
-.team-image img {
+.page-our-team .team-image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-.team-image-placeholder {
+.page-our-team .team-image-placeholder {
   width: 100%;
   height: 100%;
   display: flex;
@@ -503,26 +503,26 @@
   color: #3b82f6;
 }
 
-.team-name {
+.page-our-team .team-name {
   font-size: 1.5rem;
   font-weight: 700;
   margin-bottom: 8px;
   color: #3b82f6;
 }
 
-.team-role {
+.page-our-team .team-role {
   font-size: 1rem;
   color: #b0b0b0;
   margin-bottom: 15px;
 }
 
-.team-description {
+.page-our-team .team-description {
   color: #e0e0e0;
   line-height: 1.6;
   margin-bottom: 20px;
 }
 
-.team-skills {
+.page-our-team .team-skills {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -530,7 +530,7 @@
   margin-bottom: 20px;
 }
 
-.skill-tag {
+.page-our-team .skill-tag {
   background: rgba(59, 130, 246, 0.2);
   color: #3b82f6;
   padding: 4px 12px;
@@ -539,35 +539,35 @@
   font-weight: 500;
 }
 
-.team-social {
+.page-our-team .team-social {
   display: flex;
   gap: 15px;
   justify-content: center;
 }
 
-.social-link {
+.page-our-team .social-link {
   color: #3b82f6;
   font-size: 1.2rem;
   transition: all 0.3s ease;
 }
 
-.social-link:hover {
+.page-our-team .social-link:hover {
   color: #8b5cf6;
   transform: scale(1.2);
 }
 
-.departments-section {
+.page-our-team .departments-section {
   padding: 100px 0;
   background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
 }
 
-.departments-grid {
+.page-our-team .departments-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 30px;
 }
 
-.department-card {
+.page-our-team .department-card {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(59, 130, 246, 0.2);
   border-radius: 20px;
@@ -577,34 +577,34 @@
   backdrop-filter: blur(10px);
 }
 
-.department-card:hover {
+.page-our-team .department-card:hover {
   transform: translateY(-5px);
   border-color: rgba(59, 130, 246, 0.5);
   box-shadow: 0 15px 30px rgba(59, 130, 246, 0.2);
 }
 
-.department-count {
+.page-our-team .department-count {
   font-size: 3rem;
   font-weight: 800;
   color: #3b82f6;
   margin-bottom: 15px;
 }
 
-.department-name {
+.page-our-team .department-name {
   font-size: 1.3rem;
   font-weight: 700;
   margin-bottom: 10px;
   color: #ffffff;
 }
 
-.department-description {
+.page-our-team .department-description {
   color: #b0b0b0;
   line-height: 1.6;
 }
 
 @media (max-width: 768px) {
   .team-grid,
-  .departments-grid {
+  .page-our-team .departments-grid {
     grid-template-columns: 1fr;
   }
 }

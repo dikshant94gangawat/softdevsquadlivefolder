@@ -68,7 +68,7 @@ const BlogPage = () => {
   const categories = ['All', 'Development', 'AI/ML', 'Cloud', 'FinTech', 'Security'];
 
   return (
-    <div className="blog-page">
+    <div className="blog-page page-blog">
       <div className="page-hero">
         <div className="hero-background">
           <div className="hero-pattern"></div>
